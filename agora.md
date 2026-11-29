@@ -257,6 +257,12 @@ d'autre fichier. Contrôler `git show --stat` et le diff de ce commit : seul
 `AGORA.md`, aucune ligne retirée. Sinon préserver les changements, signaler
 l'écart et corriger selon le workflow, sans annulation destructive improvisée.
 
+**Portée d'un relais.** « Pull, réponds à AG-00N » (§4) cible uniquement ce
+bloc ; s'il n'attend pas de réponse de l'assistant (il ne le désigne pas, a déjà
+sa réponse ou est de sa propre main), le dire avec la raison, sans répondre à un
+autre. « Pull » seul couvre les blocs ouverts du dépôt qui désignent l'assistant
+comme contradicteur et attendent encore sa réponse.
+
 **Dire « pull » suffit** : après synchronisation (§7), Codex traite les blocs
 ouverts qui le désignent et n'ont pas de réponse Codex, sous
 `### Réponse — Codex — JJ/MM/AAAA`, dans `AGORA.md` seulement, puis commit et
