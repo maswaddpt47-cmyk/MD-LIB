@@ -58,8 +58,9 @@ message, sur une ligne distincte :
 
 Le relais nomme le dépôt au format GitHub `owner/nom` et le contradicteur.
 Phrase complète si nécessaire : « pull <owner/dépôt>, lis son `AGORA.md`,
-réponds à AG-00N, tu es <Codex ou Claude, session B> ». Le libellé ne prouve
-pas l'identité de session (§10).
+réponds à AG-00N, révision à examiner : <sha court, un par dépôt touché>,
+tu es <Codex ou Claude, session B> ». Le libellé ne prouve pas l'identité de
+session (§10).
 
 **L'utilisateur tranche.** Le contradicteur apporte un constat, pas une
 autorisation. Cycle : dépôt du bloc → relais utilisateur → réponse dans le
@@ -101,25 +102,13 @@ jamais sur la série des verdicts précédents.
 
 ## 6. Le gabarit d'un bloc
 
-```markdown
-## AG-00N — Titre court — ouvert le JJ/MM/AAAA
-**Auteur** : <Claude ou Codex, trace de session/travail> — lu sur `<sha court>`
-**Proposition** : trois lignes maximum.
-**Critère déclencheur** : n° et lequel.
-**Contradicteur** : Codex | Claude (session B)
-**Ce que ça engage** : ce qui serait coûteux à défaire.
-**Non vérifié par l'auteur** : limites de la vérification.
-**Si personne ne répond, je fais quoi ?** : suite autorisée et décision restante.
-**Où regarder** : fichier.js:120-180
+Gabarit unique : `AGORA.md` de ce dépôt, section « Gabarit » (copie autonome
+que chaque projet reprend, §9). Il n'est pas recopié ici pour éviter deux
+versions divergentes.
 
-### Réponse — <Codex ou Claude> — JJ/MM/AAAA
-**Auteur** : <autre session/travail, trace disponible> — lu sur `<sha court>`
-**Verdict** : confirmé | amendé | contredit
-**Constat** : avec fichier:ligne, mesure ou log.
-**Amendement** : ...
-
-### Tranché le JJ/MM/AAAA — décision : ...
-```
+« Si personne ne répond, je fais quoi ? » porte la décision restante et la
+prochaine action, visibles en tête du bloc. À la clôture, les vérifications
+restantes vont dans `CHANTIERS.md` (§8).
 
 `lu sur <sha court>` désigne le commit réellement lu (`git log --oneline -1`).
 « Non vérifié par l'auteur » oriente la contradiction vers les limites connues.

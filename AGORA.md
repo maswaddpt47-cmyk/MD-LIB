@@ -32,7 +32,8 @@ le cas dans un projet consommateur).
 **Cycle** : bloc publié sur `main` → utilisateur dit « pull » au contradicteur
 dans `maswaddpt47-cmyk/MD-LIB` → réponse publiée → utilisateur tranche.
 Phrase complète : « pull maswaddpt47-cmyk/MD-LIB, lis son `AGORA.md`, réponds
-à AG-00N, tu es <Codex ou Claude, session B> ». Aucune notification automatique
+à AG-00N, révision à examiner : <sha court, un par dépôt touché>, tu es <Codex
+ou Claude, session B> ». Aucune notification automatique
 entre comptes ou outils. L'AGORA ne bloque pas le travail indépendant ; un
 acte irréversible reste soumis avant le code. Une seule vérification de
 livraison, puis correction des écarts démontrés sans nouveau tour d'office.
@@ -72,6 +73,10 @@ contrainte 1 appliquée au bloc, jamais de la série.
 
 ### Tranché le JJ/MM/AAAA — décision : ...
 ```
+
+« Si personne ne répond » porte la décision restante et la prochaine action,
+visibles en tête du bloc. À la clôture, les vérifications restantes vont dans
+`CHANTIERS.md`.
 
 ---
 
