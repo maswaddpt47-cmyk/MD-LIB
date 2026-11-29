@@ -1,0 +1,5 @@
+# Dépôts qui ne publient pas par GitHub Pages : workflow, tâche et étape dont la
+# réussite prouve la mise en ligne. Lu en premier par attendre-deploiement.sh ;
+# les autres dépôts gardent la détection automatique (deploy-pages, sinon Pages).
+# Format : propriétaire/dépôt|chemin du workflow|tâche|étape (casse du dépôt ignorée)
+maswaddpt47-cmyk/PAPPERBOARD|.github/workflows/ci-deploy.yml|deploy|Vérifier la mise en ligne

@@ -15,6 +15,12 @@ ne permet pas son exécution ou son accès à l'API, vérifier les mêmes élém
 avec le connecteur GitHub disponible : SHA, workflows attendus, étapes de
 publication et résultats. Nommer le moyen utilisé et les limites éventuelles.
 
+Choix du workflow attendu, dans l'ordre : la déclaration du dépôt dans
+`outils/deploiements-attendus.txt` (dépôt qui ne publie pas par GitHub Pages,
+par exemple PAPPERBOARD chez Alwaysdata, 29/11/2026), puis le workflow unique
+qui utilise `actions/deploy-pages`, puis le déploiement automatique de Pages.
+Un dépôt qui répond « ➖ » alors que sa CI est verte s'ajoute à cette liste.
+
 - **✅ Succès vérifié pour le SHA nommé** : l'annonce est possible.
 - **❌ Échec** : signaler l'étape en échec ; corriger une cause établie, sans
   inventer un défaut du dépôt ni une panne de la plateforme.

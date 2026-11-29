@@ -6,7 +6,8 @@
 #
 # Usages :
 #   attendre-deploiement.sh [dossier-du-depot] [branche|sha] [workflow tâche étape]
-#       Défauts : dossier courant, main, puis le workflow du dépôt qui publie
+#       Défauts : dossier courant, main, puis la déclaration du dépôt dans
+#       deploiements-attendus.txt, sinon le workflow du dépôt qui publie
 #       par `actions/deploy-pages` s'il est unique, sinon le workflow
 #       automatique de GitHub Pages. Pour un autre cas, préciser son chemin,
 #       la tâche et l'étape.
@@ -86,6 +87,23 @@ for path in sorted(glob.glob(os.path.join(sys.argv[1], ".github/workflows/*.y*ml
 if len(found) == 1:
     print("\n".join(found[0]))
 PY
+}
+
+# Déclaration explicite (outils/deploiements-attendus.txt) pour un dépôt qui ne
+# publie pas par GitHub Pages (29/11/2026 : PAPPERBOARD, déployé chez Alwaysdata
+# par « Tests et déploiement », répondait « non vérifié » en attendant Pages).
+# Sinon, détection automatique ci-dessus.
+workflow_attendu() {
+  local dir="$1" url slug liste
+  liste="$(dirname "$0")/deploiements-attendus.txt"
+  url=$(git -C "$dir" remote get-url origin 2>/dev/null)
+  slug=$(printf '%s' "$url" | sed -nE 's#^(https://([^/@]+@)?github\.com(:443)?/|ssh://git@github\.com(:22)?/|git@github\.com:)(.*)$#\5#p' | sed -E 's#\.git$##')
+  if [ -n "$slug" ] && [ -f "$liste" ]; then
+    local ligne
+    ligne=$(grep -v '^#' "$liste" | awk -F'|' -v s="$slug" 'tolower($1)==tolower(s) {print; exit}')
+    if [ -n "$ligne" ]; then printf '%s\n' "$ligne" | awk -F'|' '{print $2; print $3; print $4}'; return; fi
+  fi
+  detecter_workflow "$dir"
 }
 
 attendre() {
@@ -244,7 +262,7 @@ PY
     fi
   fi
   if (( $# <= 2 )); then
-    mapfile -t propre < <(detecter_workflow "$dir")
+    mapfile -t propre < <(workflow_attendu "$dir")
     if (( ${#propre[@]} == 3 )); then attendre "$dir" "$ref" "${propre[@]}"; exit $?; fi
   fi
   attendre "$dir" "$ref" "${@:3}"; exit $?
@@ -261,7 +279,7 @@ for dir in "$RACINE"/*/; do
     # Un push met à jour origin/<br> : son reflog date l'envoi.
     t=$(git -C "$dir" reflog show --date=unix "origin/$br" -1 2>/dev/null | sed -nE 's/.*@\{([0-9]+)\}: update by push.*/\1/p')
     [ -n "$t" ] && [ $((maintenant - t)) -le "$FENETRE" ] || continue
-    mapfile -t propre < <(detecter_workflow "$dir")
+    mapfile -t propre < <(workflow_attendu "$dir")
     if (( ${#propre[@]} == 3 )); then
       sortie=$(attendre "$dir" "$br" "${propre[@]}"); code=$?
     else
