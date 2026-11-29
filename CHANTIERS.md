@@ -154,4 +154,6 @@ leur politique propre ; les références institutionnelles restent conditionnell
 
 ## Pistes
 
-Aucune piste en attente.
+- **Proposée le 29/11/2026 — Révision à examiner dans le relais.** Le §4 d'`agora.md` identifie le dépôt et le bloc ; son §6 indique la révision lue par l'auteur. AG-067 de NEWGEN indique les deux révisions livrées dans la réponse. Ajouter à la phrase de relais la révision à examiner par dépôt touché, ou préciser qu'il s'agit d'un choix avant code. Charge faible.
+- **Proposée le 29/11/2026 — Décision restante en tête du bloc.** AG-066 de NEWGEN contient un arbitrage et des suites sous « Blocs ouverts ». Réutiliser le champ « Si personne ne répond » pour rendre visible la prochaine action ; à la clôture, noter la décision, la révision des corrections et transférer les vérifications restantes dans `CHANTIERS.md` conformément au §8. Charge faible.
+- **Proposée le 29/11/2026 — Essai d'autonomie au prochain bloc de SpeedDial.** Le test du §9 reste non consigné pour ce projet. Sur un bloc réel, faire le relais manuel vers l'autre éditeur dans une session sans MD-LIB et noter dépôt, bloc et commit de réponse. L'essai dépend d'un prochain bloc et d'une session indépendante. Charge d'un passage de relecture.
