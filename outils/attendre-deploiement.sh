@@ -222,6 +222,15 @@ try:
         elapsed = monotonic() - start
         if run:
             code, detail = publication_result(run)
+            # Commit donné sans branche : l'exécution d'une branche de travail (tâche de
+            # publication sautée) n'est pas la publication ; attendre celle de la branche
+            # publiée (29/11/2026, PAPPERBOARD : « deploy (skipped) » lu sur la branche).
+            if code == 3 and branch == "commit" and detail.endswith("(skipped)"):
+                matching = [r for r in matching if r is not run]
+                run = max(matching, key=lambda item: (item["created_at"], item["id"], item["run_attempt"]), default=None)
+                if run:
+                    code, detail = publication_result(run)
+        if run and not (code == 3 and branch == "commit" and detail.endswith("(skipped)")):
             if code != 2:
                 conclude(code, detail, run)
             elapsed = monotonic() - start
