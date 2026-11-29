@@ -1,16 +1,6 @@
 # CHANTIERS — état courant de MD-LIB
 
-État au **27/11/2026 à 23:23** (Paris), base `main` `ab38822` + clôture de la session sms-mail-multi (règle 32) : **règles 80** (réécriture d'historique : clone complet, réécriture ciblée, contrôle par clone miroir avec `refs/pull/*`), **81** (mutation : vérifier d'abord que la base passe), **82** (données de test : jamais de valeur vue sur une capture) et **83** (commit seulement après lecture de la suite), approuvées par l'utilisateur le 27/11/2026 (« Écrit les 4 »). **Propagation aux `AGENTS.md` non faite** : à proposer projet par projet au prochain « pull » (règle 47) ; le chargement commun de `collaboration.md` suffit aux sessions Claude.
-
-Précédent : État au **24/11/2026** (Paris), base `main` `76cd340` + clôture de la session SpeedDial (règle 32) : précisions des règles 5 (projet absent de la session : message prêt à coller) et 59 (fichier réel joint : ne pas l'exploiter, proposer l'effacement), reprise dans `rgpd-securite.md` ; `outils/attendre-deploiement.sh` détecte le workflow propre au dépôt qui publie Pages (`76cd340`). Accord de l'utilisateur.
-
-Précédent : État au **23/11/2026** (Paris), base `main` `47cd250` (relue par « pull » : `attendre-deploiement.sh` vérifie le workflow de publication attendu pour le SHA ; un dépôt à workflow personnalisé, comme sms-mail-multi, doit le nommer, sinon ➖). Avant : état au **22/11/2026 à 10:34** (Paris), base `main` `88881dd`.
-Le contrôle du workflow, de la tâche et de l'étape de publication a été corrigé.
-
-État précédent au **21/11/2026 à 00:48** (Paris) : clôture de la session ATELIERS (règle 32), **règles 74** (faux serveur de test à la forme complète de la vraie réponse) et **75** (un test ne cible jamais un nombre seul), approuvées par l'utilisateur ; non propagées, lues par l'import commun. Avant : état au **21/11/2026 à 00:41** (Paris), base `main` `fbd5f9f` : clôture de session (règle 32), deux règles approuvées par l'utilisateur : **règle 73** (message d'erreur fidèle à la cause, cas SpeedDial du 20/11) et manifeste d'une application installée (`pwa-service-worker.md` §5, cas sms-mail-multi du 19/11). Non propagées : chaque projet les lit par l'import commun ; la correction des messages SpeedDial se fait dans sa propre session (prompt remis le 20/11). Avant : état au **20/11/2026 à 00:01** (Paris), base `main` `fc1c76d` (relue par « pull » : écart de taux de présence de NEWGEN sans objet dans le code, une seule règle depuis AG-032/037). Avant : état au **18/11/2026 à 13:43** (Paris), base `main` `c6c28d6` (relue par « pull » : alignements de l'annonce AGORA et du relecteur faits dans sms-mail-multi, NEWGEN, NextStep, PAPPERBOARD, SpeedDial, GDINV2 et MentiAnalyser ; règle 62 précisée, une seule numérotation par message, `4146dbd`). Avant : état au **16/11/2026 à 22:20** (Paris), base `main` `387ce47`.
-La réorganisation de MD-LIB et le circuit Claude/Codex symétrique ont été
-approuvés par l'utilisateur le 16/11/2026. Les anciennes passations restent
-dans Git.
+État au **29/11/2026** (Paris), base `main` `749d301` : phrase de relais AGORA avec la révision à examiner, gabarit de bloc unique (`AGORA.md`), pistes consignées ci-dessous. Règles 80 à 83 (27/11/2026) approuvées par l'utilisateur, lues par l'import commun de `collaboration.md` ; **propagation aux `AGENTS.md` non faite** (règle 47, projet par projet au prochain « pull »). Les états antérieurs (16/11 au 27/11/2026) et leurs décisions sont dans `git log -- CHANTIERS.md`. La réorganisation de MD-LIB et le circuit Claude/Codex symétrique ont été approuvés le 16/11/2026.
 
 ## Contrôles et reprise
 
@@ -160,3 +150,6 @@ leur politique propre ; les références institutionnelles restent conditionnell
 - **Proposée et appliquée le 29/11/2026 (Claude) — Gabarit unique.** Le gabarit vivait dans `AGORA.md` et `agora.md` §6 ; seule la copie autonome de `AGORA.md` reste, `agora.md` y renvoie.
 - **Proposée le 29/11/2026 (Claude), en attente — Script `check-agora.sh`.** Contrôle des champs du gabarit et du total des verdicts, sans échec. À reprendre si les blocs se multiplient.
 - **Proposée le 29/11/2026 (Claude), en attente — Exemples limites au critère 7.** Une ligne au §3, seulement si un cas réel gêne.
+- **Appliquée le 29/11/2026 (Claude) — Élagage de l'en-tête.** Un seul état conservé ; le détail est dans Git (règle 8ter).
+- **Proposée le 29/11/2026 (Claude), en attente — Propager les règles 80 à 83 aux `AGENTS.md`.** Hors du périmètre de cette session (un seul dépôt) ; à faire au prochain « pull » de chaque projet, après accord sur la liste (règle 47). Hypothèse non vérifiée : lesquels contiennent déjà ces règles.
+- **Proposée le 29/11/2026 (Claude), en attente — Seuil de taille sur `collaboration.md`.** Le script `check-chantiers.sh` est dans ATELIERS_NEWGEN, donc à modifier là-bas. Seuil suggéré : 500 lignes, estimation à discuter (fichier à 430 lignes, 25,7 Ko).
