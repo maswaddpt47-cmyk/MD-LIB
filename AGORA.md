@@ -32,11 +32,13 @@ le cas dans un projet consommateur).
 **Cycle** : bloc publié sur `main` → utilisateur dit « pull » au contradicteur
 dans `maswaddpt47-cmyk/MD-LIB` → réponse publiée → utilisateur tranche.
 Phrase complète : « pull maswaddpt47-cmyk/MD-LIB, lis son `AGORA.md`, réponds
-à AG-00N, révision à examiner : <sha court, un par dépôt touché>, tu es <Codex
-ou Claude, session B> ». Aucune notification automatique
-entre comptes ou outils. L'AGORA ne bloque pas le travail indépendant ; un
-acte irréversible reste soumis avant le code. Une seule vérification de
-livraison, puis correction des écarts démontrés sans nouveau tour d'office.
+à AG-00N sur <objet de la relecture>, tu es <Codex ou Claude, session B> ».
+Pour l'objet, écrire « la livraison au commit `<SHA livré>` » ou « le choix
+avant code sur `<SHA de base>` ». Indiquer un SHA par dépôt touché.
+Aucune notification automatique entre comptes ou outils. L'AGORA ne bloque
+pas le travail indépendant ; un acte irréversible reste soumis avant le code.
+Une seule vérification de livraison, puis correction des écarts démontrés
+sans nouveau tour d'office.
 
 ## Sincérité
 

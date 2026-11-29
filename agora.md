@@ -58,9 +58,10 @@ message, sur une ligne distincte :
 
 Le relais nomme le dépôt au format GitHub `owner/nom` et le contradicteur.
 Phrase complète si nécessaire : « pull <owner/dépôt>, lis son `AGORA.md`,
-réponds à AG-00N, révision à examiner : <sha court, un par dépôt touché>,
-tu es <Codex ou Claude, session B> ». Le libellé ne prouve pas l'identité de
-session (§10).
+réponds à AG-00N sur <objet de la relecture>, tu es <Codex ou Claude, session B> ».
+Pour l'objet, écrire « la livraison au commit `<SHA livré>` » ou « le choix
+avant code sur `<SHA de base>` ». Indiquer un SHA par dépôt touché. Le libellé
+ne prouve pas l'identité de session (§10).
 
 **L'utilisateur tranche.** Le contradicteur apporte un constat, pas une
 autorisation. Cycle : dépôt du bloc → relais utilisateur → réponse dans le
