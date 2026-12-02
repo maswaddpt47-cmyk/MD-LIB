@@ -73,6 +73,7 @@ Les preuves détaillées et anciens commits de propagation sont dans Git.
 | SpeedDial | Projet personnel, Pages, publication directe sur `main`. |
 | CRConum-V10 | Pages et « Main toujours » décidés le 13/11/2026. |
 | MentiAnalyser | Relire sa passation ; ménage `CLAUDE.md`, synchronisation règle 63 et tests de la CI le 17/11/2026 (`823c904`) ; annonce AGORA, rôles symétriques et relais « pull » (`74eae2c`) ; `AGENTS.md` à jour. |
+| suivi-accompagnements | Projet CD47 (données d'agents), Pages, publication directe sur `main`, socle posé le 02/12/2026 ; AGORA installée (AG-001 clos, AG-002 ouvert), test d'auto-suffisance pas encore passé ; `tests/test.js` à lancer avant push ; `AGENTS.md` essentiel sans les règles 80 à 83 (à ajouter au prochain passage). |
 
 ## Reste à propager
 
