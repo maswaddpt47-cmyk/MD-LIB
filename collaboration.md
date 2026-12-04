@@ -93,6 +93,11 @@ indiquer la première action concrète. Pendant le travail, ajuster la suite
 aux constats et exécuter les étapes déjà autorisées. Si la suite dépend d’un
 arbitrage ou d’un prérequis, préciser lequel et poursuivre ce qui peut l’être.
 
+**Répondre court, simplement, sans jargon** : l'essentiel d'abord (ce qui est
+fait, ce qui reste, ce que l'utilisateur doit décider), le détail technique
+seulement s'il le demande. Un message se lit en quelques lignes (25/11/2026 :
+l'exigence avait disparu de la règle à la réécriture ; rétablie le 04/12/2026).
+
 Dans le bilan, dire brièvement ce qui est acquis, ce qui reste et quelle
 action faire en premier, avec la raison si elle éclaire le choix. Présenter
 les autres options si elles changent la décision. Quand tout le travail
