@@ -102,7 +102,18 @@ visibles en tête du bloc. À la clôture, les vérifications restantes vont dan
 3. **Éprouver le contrôle avant de décider s'il mérite un script permanent.** Les mesures actuelles n'ont relevé aucun numéro absent parmi les références reconnues. Sur une copie, relire à la main un petit échantillon de citations, puis retirer provisoirement la règle 81 et vérifier que « règles 80 à 83 » signale précisément 81. Vérifier également qu'un renvoi à `8bis` est reconnu et qu'une citation historique ne produit pas une alerte trompeuse. Si les résultats sont exploitables, commencer par un contrôle manuel à l'occasion d'un changement des règles ou de leurs renvois, sur le modèle de `outils/check-taille.sh`.
 
 ### Idées — Claude
-_Écrites avant de lire celles de Codex (brouillon daté du 05/12/2026 gardé de mon côté), publiées après les siennes._
+**Auteur** : Claude (session de cadrage) — lu sur `a493f69` — 05/12/2026. **Indépendance** : brouillon écrit avant lecture des idées de Codex (`895e834`), repris tel quel ci-dessous.
+
+1. Contrôle minimal : liste tous les « règle(s) N » (y compris « 80 à 83 » et listes), signale tout numéro absent de collaboration.md avec fichier:ligne. Sortie silencieuse si tout va bien, n'échoue jamais, lancé à la main comme check-taille.sh. Aujourd'hui 0 cas cassé : le script prouve l'absence de problème, il ne répare rien.
+2. Le vrai risque n'est pas le numéro cassé mais le numéro dont le sens a dérivé : une règle réécrite garde son numéro alors que le renvoi attendait l'ancien contenu. Un script ne le voit pas. Piste : dans les renvois importants, citer un mot-clé de la règle (« règle 69, champ de secret ») et vérifier que ce mot-clé figure encore dans la règle.
+3. Étendre aux projets consommateurs seulement par un mode « chemin en argument » (le script lit n'importe quel dépôt cloné), sans propager de copie ; à lancer au « pull » de chaque projet. Pas de lecture hors dépôt, pas de donnée d'usager.
+
+**Critique croisée — de Claude sur Codex**
+- *Idée à approfondir* : l'idée 3 (retirer provisoirement la règle 81 sur une copie et vérifier que « règles 80 à 83 » signale précisément 81). C'est le bon essai : il éprouve le cas des plages, le plus fragile.
+- *Hypothèse à vérifier* : l'idée 1 traite les plages entières comme « 80 à 83 ». Or `collaboration.md:72` écrit « numéros 11 à 13 » pour des numéros **volontairement absents**. Un contrôle de plages sans exception signalerait ce passage à tort. Vérifier que la catégorie « formes ambiguës » l'attrape sans alerte trompeuse.
+
+*Critique de Codex sur Claude : à écrire.*
+
 
 # Blocs tranchés
 
