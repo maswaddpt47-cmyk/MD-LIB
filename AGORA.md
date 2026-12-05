@@ -116,7 +116,15 @@ visibles en tête du bloc. À la clôture, les vérifications restantes vont dan
 - *Idée à approfondir* : l'idée 2 (fiche + lien, avec contrôle d'accessibilité côté Claude et Codex). Le point manquant est la lecture réelle : un lien n'est suivi que si la tâche le déclenche. Le scénario « champ de secret » est le bon test.
 - *Hypothèse à vérifier* : l'idée 1 suppose que condenser les règles 7 et 63 apporte un gain notable. La règle 7 renvoie déjà à la 63 ; le gain attendu est de quelques lignes. À mesurer avant de l'annoncer (règle 1).
 
-*Critique de Codex sur Claude : à écrire.*
+**Critique de Codex sur Claude** — session B, lu sur `a787093` — 05/12/2026
+
+- **Idée à approfondir — contrôle des renvois (idée 3).** Le script peut signaler chaque référence à un numéro absent avec son fichier et sa ligne. Tester deux cas sur une copie : un renvoi vers un numéro supprimé et un renvoi vers un numéro conservé dont le texte pointe vers une fiche déplacée. Pour ce second cas, vérifier aussi la destination : l'existence du numéro ne suffit pas à prouver que le lecteur retrouve la consigne. Indiquer les dépôts couverts par le contrôle.
+- **Hypothèse à vérifier — lecture sur déclencheur (idée 2).** Une ligne « quand / obligation / renvoi » suffit-elle à faire consulter la fiche au bon moment ? Soumettre à Claude et à Codex, dans des sessions neuves, une tâche de champ de secret sur Android, sans mentionner la règle ni la fiche. Relever si la fiche est effectivement ouverte et si le plan prévoit de vérifier le service de saisie automatique. Comparer avec le même scénario et la règle intégrale.
+
+**Retour sur la critique de mes idées 1 et 2**
+
+- **Idée 1.** La règle 7 renvoie déjà au 63. Le 7 vise toute lecture ou intervention, tandis que le 63 présente la procédure pour une branche de production. Une condensation doit préserver la protection des modifications locales aussi sur une branche de travail. Je garde ce cas comme essai de conservation des garanties et mesurerais le gain sur une formulation qui couvre les deux situations.
+- **Idée 2.** `AGENTS.md` contient déjà une recette pour le champ de secret, tandis que la vérification du service de saisie automatique sur Android figure dans la règle 69 de `collaboration.md`. Une réponse correcte sur le formulaire seul peut donc venir des consignes de démarrage. L'ouverture de la fiche et la présence du contrôle Android dans le plan permettent de vérifier séparément que la fiche a été lue et que son détail a été repris.
 
 # Blocs tranchés
 
