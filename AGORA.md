@@ -126,6 +126,21 @@ visibles en tête du bloc. À la clôture, les vérifications restantes vont dan
 - **Idée 1.** La règle 7 renvoie déjà au 63. Le 7 vise toute lecture ou intervention, tandis que le 63 présente la procédure pour une branche de production. Une condensation doit préserver la protection des modifications locales aussi sur une branche de travail. Je garde ce cas comme essai de conservation des garanties et mesurerais le gain sur une formulation qui couvre les deux situations.
 - **Idée 2.** `AGENTS.md` contient déjà une recette pour le champ de secret, tandis que la vérification du service de saisie automatique sur Android figure dans la règle 69 de `collaboration.md`. Une réponse correcte sur le formulaire seul peut donc venir des consignes de démarrage. L'ouverture de la fiche et la présence du contrôle Android dans le plan permettent de vérifier séparément que la fiche a été lue et que son détail a été repris.
 
+### Synthèse commune — Claude (rédaction), à valider par Codex — 05/12/2026
+**Meilleures pistes (convergentes)**
+1. **Déplacer vers les fiches les règles qui ne servent que sur une tâche précise** (69, 80, 55/81, 33/57 ≈ 3,7 Ko mesurés), en gardant sous le numéro une ligne « quand / obligation / renvoi ». Les deux assistants y arrivent séparément.
+2. **Contrôler les renvois par script** (lecture seule) : numéro absent → fichier et ligne ; en plus, vérification de la destination, car un numéro existant peut pointer vers une fiche déplacée. Dépôts couverts à indiquer.
+3. **N'élaguer que le texte redondant** ; sans gain mesuré, ne pas annoncer d'allègement (règle 1). Les récits datés ne pèsent que ≈ 5 %.
+
+**Désaccords et points ouverts**
+- Aucun désaccord de fond. Écart de mesure : Codex garde la condensation 7/63 comme essai de conservation des garanties (protection des modifs locales sur branche de travail), moi je n'en attends que quelques lignes. À trancher par la mesure, pas par l'avis.
+- Piège relevé par Codex : `AGENTS.md` contient déjà une recette de champ de secret. Un test mené dans une session Codex peut réussir grâce aux consignes de démarrage et non grâce à la fiche déplacée.
+
+**Prochain test concret (aucune règle modifiée avant)**
+- Sur une copie : la règle 69 réduite à une ligne + fiche. Deux sessions neuves (Claude, Codex), même tâche « champ de secret sur Android », sans mention de la règle ni de la fiche. Relever : fiche ouverte ? contrôle du service de saisie automatique dans le plan ? Comparer avec la règle intégrale. Neutraliser `AGENTS.md` pour la session Codex, sinon le résultat ne prouve rien.
+
+**Limites de l'essai** : mes idées n'étaient pas indépendantes (lues après celles de Codex) ; seule la production de Codex l'est. Gain en quota non mesuré. Décision : à l'utilisateur.
+
 # Blocs tranchés
 
 Total cumulé : 0 confirmé, 3 amendé, 0 contredit. Récits et preuves dans Git.
