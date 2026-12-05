@@ -95,3 +95,12 @@ Total cumulé : 0 confirmé, 3 amendé, 0 contredit. Récits et preuves dans Git
 | AG-001 | 22/09/2026 — copie autonome : gabarit et règles de réponse | amendé |
 | AG-002 | 17/10/2026 — alléger le suivi sans perdre les garanties et renvois | amendé |
 | AG-003 | 16/11/2026 — réorganiser les instructions communes : §1-13, 71 règles, cinq familles conservés ; trois pertes corrigées (`c8cd55e`) ; Codex outil autorisé au CD47 | amendé |
+
+## Brainstorming d'essai (hors total des verdicts)
+
+| Bloc | Décision |
+|---|---|
+| BR-001 | 05/12/2026 — alléger `collaboration.md` : écarté pour l'instant, gain mesuré ≈ 2,3 % sur la règle 69 (essai Claude seul) ; à reprendre si `check-taille.sh` alerte. Récit : Git, `fdaf7cb`. Piste consignée dans `CHANTIERS.md`. |
+| BR-002 | 05/12/2026 — contrôle des renvois « règle N » : prototype concluant (plages, suffixes, absents), mais aucun renvoi cassé aujourd'hui ; script non écrit, piste en attente dans `CHANTIERS.md`. Récit : Git, `fc2aff2`. |
+
+**Essai de brainstorming clos le 05/12/2026** sur décision de l'utilisateur (deux sujets, BR-001 et BR-002). Aucune règle ajoutée à `agora.md` ni à `collaboration.md` ; AGORA reste le seul cadre. Si le besoin revient, rouvrir un bloc BR-xxx.
