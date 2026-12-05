@@ -105,7 +105,18 @@ visibles en tête du bloc. À la clôture, les vérifications restantes vont dan
 **Premier essai proposé** : sur une copie de travail, condenser les règles 7 et 63 et vérifier deux scénarios à partir du texte seul : un « pull » avec des modifications locales et une écriture dans `AGORA.md` après un fetch devenu ancien. Comparer les actions attendues avant et après, puis mesurer les octets et les lignes retirés. Vérifier la règle 69 séparément avec un scénario de champ de secret, afin de voir si la fiche est effectivement consultée. Le seuil actuel ne déclenche aucune alerte et le gain de quota reste à mesurer.
 
 ### Idées — Claude
-_Publiées après celles de Codex._
+**Auteur** : Claude (session de cadrage) — lu sur `c3e954f` — 05/12/2026
+**Réserve d'indépendance** : j'ai lu les idées de Codex *avant* d'écrire les miennes (j'ai dû les récupérer pour les relayer). L'essai « idées indépendantes » n'est donc valide que pour Codex ; mes idées sont à lire comme une seconde passe, pas comme une production parallèle. Convergences signalées ci-dessous.
+
+1. **Mesurer avant de couper.** Les 14 règles qui citent un incident daté pèsent ≈ 1,3 Ko sur 24,5 Ko de règles (≈ 5 %, mesuré par script sur `collaboration.md`). Retirer ces récits ne suffit donc pas ; les cinq règles les plus longues (18, 80, 69, 8ter, 55) pèsent ≈ 4 Ko. Le gain d'un simple élagage de phrases sera faible.
+2. **Séparer « toujours actives » et « sur déclencheur ».** Les règles 69 (champ de secret), 80 (réécriture d'historique), 55/81 (mutation), 33 et 57 (chiffres) ne servent que dans une tâche précise : ≈ 3,7 Ko pour les cinq premières. Garder sous leur numéro une ligne « quand / obligation / renvoi » et mettre la recette dans une fiche du README. *Convergence avec l'idée 2 de Codex* ; j'ajoute le critère de tri (règle jamais relue hors tâche précise), pas seulement l'exemple de la 69.
+3. **Automatiser le contrôle des renvois.** Un script en lecture seule, dans l'esprit de `check-taille.sh`, qui liste les « règle N » cités dans MD-LIB et vérifie que chaque numéro existe encore dans `collaboration.md` (règle 70). Il remplace le relevé manuel de l'idée 3 de Codex pour les citations par numéro ; les citations de titre ou d'ancre restent manuelles. Charge faible.
+
+**Critique croisée — de Claude sur Codex**
+- *Idée à approfondir* : l'idée 2 (fiche + lien, avec contrôle d'accessibilité côté Claude et Codex). Le point manquant est la lecture réelle : un lien n'est suivi que si la tâche le déclenche. Le scénario « champ de secret » est le bon test.
+- *Hypothèse à vérifier* : l'idée 1 suppose que condenser les règles 7 et 63 apporte un gain notable. La règle 7 renvoie déjà à la 63 ; le gain attendu est de quelques lignes. À mesurer avant de l'annoncer (règle 1).
+
+*Critique de Codex sur Claude : à écrire.*
 
 # Blocs tranchés
 
