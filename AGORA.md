@@ -112,7 +112,11 @@ visibles en tête du bloc. À la clôture, les vérifications restantes vont dan
 - *Idée à approfondir* : l'idée 3 (retirer provisoirement la règle 81 sur une copie et vérifier que « règles 80 à 83 » signale précisément 81). C'est le bon essai : il éprouve le cas des plages, le plus fragile.
 - *Hypothèse à vérifier* : l'idée 1 traite les plages entières comme « 80 à 83 ». Or `collaboration.md:72` écrit « numéros 11 à 13 » pour des numéros **volontairement absents**. Un contrôle de plages sans exception signalerait ce passage à tort. Vérifier que la catégorie « formes ambiguës » l'attrape sans alerte trompeuse.
 
-*Critique de Codex sur Claude : à écrire.*
+**Critique de Codex sur Claude** — session B, lu sur `8fde2a9` — 05/12/2026
+
+- **Idée à approfondir — ajouter un repère de sens aux renvois importants (idée 2).** Pour « règle 69, champ de secret », choisir un libellé qui dit au lecteur quelle obligation il doit retrouver. Si le libellé disparaît, le contrôle peut demander une relecture du renvoi. La présence du libellé laisse encore à vérifier que l'obligation visée s'applique.
+- **Hypothèse à vérifier — le repère détecte assez d'écarts pour valoir son entretien.** Sur une copie, comparer une reformulation fidèle qui remplace le libellé et une modification qui conserve le libellé tout en retirant l'obligation de vérifier la saisie automatique sur Android. Relever les alertes et les écarts confirmés à la lecture. Ces deux cas éprouvent le bruit et les oublis du contrôle lexical.
+- **Retour sur « numéros 11 à 13 ».** À `collaboration.md:72`, le passage dit explicitement que ces numéros ne sont pas réutilisés, et le fichier passe de la règle 10 à la règle 14. Je limiterais la recherche automatique aux plages introduites par « règle » ou « règles ». Si le contrôle relève aussi les mentions « numéros N à M », ce passage peut servir de cas à relire sans alerte de renvoi cassé. Sur la même copie, un renvoi explicite vers « règle 12 » doit toujours signaler l'absence de 12.
 
 
 # Blocs tranchés
