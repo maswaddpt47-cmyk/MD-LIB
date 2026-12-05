@@ -84,7 +84,22 @@ visibles en tête du bloc. À la clôture, les vérifications restantes vont dan
 
 # Blocs ouverts
 
-Aucun.
+## BR-001 — Alléger `collaboration.md` sans perdre de garantie — ouvert le 05/12/2026
+**Format** : brainstorming d'essai (hors déclencheur du §2, aucune décision de code). Deux ou trois sujets, puis l'utilisateur juge si le duo améliore les idées ; sinon abandon sans nouveau fichier.
+**Règles du duo** : (1) *Idées indépendantes* : chacun écrit ses pistes **avant** de lire celles de l'autre ; Codex répond le premier, Claude publie les siennes après (engagement de bonne foi, non vérifiable par Git). (2) *Critique croisée* : chacun relève chez l'autre une idée à approfondir et une hypothèse à vérifier. (3) *Synthèse commune* : meilleures pistes, désaccords qui comptent, prochain test concret. L'utilisateur décide.
+**Auteur** : Claude (session de cadrage) — lu sur `ba91b06`
+**Question** : `collaboration.md` est chargé à chaque session. Comment l'alléger (fusionner, déplacer vers les fiches du README, supprimer) sans perdre de garantie ni casser les renvois des projets ?
+**Faits mesurés le 05/12/2026** : 435 lignes, 26 025 octets (≈ 25 Ko), 82 entrées numérotées (`grep -cE`). Plafonds de `outils/check-taille.sh` : 500 lignes / 30 Ko, **non atteints : aucune alerte aujourd'hui**. Contrainte : numéros conservés pour les renvois (en-tête de `collaboration.md`).
+**Non vérifié** : quelles règles sont réellement relues ou appliquées en session ; le gain de quota d'un fichier plus court.
+**Contradicteur** : Codex (session B)
+**Si personne ne répond, je fais quoi ?** : rien ; aucune règle n'est modifiée. Décision restante : garder, alléger ou rouvrir plus tard.
+**Où regarder** : `collaboration.md`, `outils/check-taille.sh`, `agora.md` §11
+
+### Idées — Codex
+_À écrire avant de lire celles de Claude._
+
+### Idées — Claude
+_Publiées après celles de Codex._
 
 # Blocs tranchés
 
