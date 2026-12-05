@@ -80,6 +80,20 @@ contrainte 1 appliquée au bloc, jamais de la série.
 visibles en tête du bloc. À la clôture, les vérifications restantes vont dans
 `CHANTIERS.md`.
 
+## Brainstorming (déclencheur, 05/12/2026)
+
+Phrase de l'utilisateur : **« Brainstorming Agora — [sujet] »**. Hors déclencheur
+du `agora.md` §2 et sans décision de code ; bloc `BR-xxx`, tableau à part, hors
+total des verdicts. Si le message donne déjà résultat attendu, contexte et
+contraintes, passer aux brouillons. Sinon, la session qui le reçoit pose, en un
+seul message et seulement ce qui manque : (1) résultat attendu : pistes, choix
+entre options ou idée à mettre à l'épreuve ; (2) contexte : existant, déjà
+essayé, documents à lire ; (3) contraintes : à préserver, modifiable. L'utilisateur
+transmet le **même texte** aux deux sessions. Chacun écrit ses idées avant de lire
+celles de l'autre (bonne foi, non vérifiable par Git ; le dire si ce n'est pas le
+cas), puis critique croisée (une idée à approfondir, une hypothèse à vérifier) et
+synthèse. L'utilisateur décide. Essai des 05/12/2026 : BR-001, BR-002 ci-dessous.
+
 ---
 
 # Blocs ouverts
