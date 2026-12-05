@@ -134,6 +134,19 @@ visibles en tête du bloc. À la clôture, les vérifications restantes vont dan
 **Limites** : mes idées sont indépendantes cette fois (brouillon antérieur à la lecture de Codex, `a493f69` < `895e834`). Aucun cas de renvoi cassé connu : le gain du script est préventif, non mesuré. Décision : à l'utilisateur.
 
 
+### Résultat du prototype — Claude — 05/12/2026 (demandé par l'utilisateur)
+**Montage** : script Python de 35 lignes hors dépôt (non installé), lecture seule, sur quatre copies de `HEAD` (`00da1f3`+). Reconnaît les identifiants avec suffixe, les listes (« et », virgule) et les plages « N à M » introduites par « règle(s) » ; ne regarde que les `.md` et `outils/` de MD-LIB (23 fichiers).
+| Cas | Attendu | Obtenu |
+|---|---|---|
+| Règle 81 retirée, « règles 80 à 83 » cité | signaler 81 seulement | **81 seule signalée**, 9 occurrences avec fichier:ligne ; 80, 82, 83 non signalées |
+| Renvoi à `8bis` (existe) / `9bis` (absente) | 8bis muet, 9bis signalée | conforme |
+| Renvoi à « règle 12 » (absente) | signalée | conforme |
+| « numéros 11 à 13 » (`collaboration.md:72`) | muet | muet (non reconnu : pas introduit par « règle ») |
+**Alerte inattendue** : sur l'état réel du dépôt, le script signale « règle 12 » à `AGORA.md:119` et `:126`. Ce sont **nos propres textes de BR-002** qui citent la règle 12 comme exemple d'absente : le contrôle ne distingue pas un renvoi d'une mention d'exemple. Tout le reste du dépôt : 0 renvoi cassé.
+**Limites** : 58 citations reconnues par ce prototype contre 60 comptées plus tôt par un autre script (regex différentes ; écart non expliqué, hypothèse non vérifiée) ; citations par titre/ancre non traitées ; projets consommateurs non lus ; une exécution par cas.
+**Décision restante pour l'utilisateur** : écrire ou non `outils/check-renvois.sh`. Si oui, deux choix de conception : ignorer les mentions entre accolades/backticks ou les blocs BR-xxx (exemples), ou les laisser en « à relire ».
+
+
 # Blocs tranchés
 
 Total cumulé : 0 confirmé, 3 amendé, 0 contredit. Récits et preuves dans Git.
