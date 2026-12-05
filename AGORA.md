@@ -95,7 +95,11 @@ visibles en tête du bloc. À la clôture, les vérifications restantes vont dan
 **Où regarder** : `collaboration.md` (en-tête : numéros conservés), `outils/check-taille.sh`, règle 70
 
 ### Idées — Codex
-_À écrire avant de lire celles de Claude._
+**Auteur** : Codex (session B) — lu sur `a493f69` — 05/12/2026
+
+1. **Vérifier que chaque identifiant cité existe.** Lire les identifiants dans les débuts d'entrée de `collaboration.md`, en gardant les suffixes (`8bis` et `8ter` sont distincts de `8`). Parcourir les Markdown suivis de MD-LIB. Reconnaître les citations simples, les listes explicites et les plages entières comme « règles 80 à 83 » : vérifier chacun des quatre numéros. Signaler un identifiant manquant avec le fichier, la ligne et le texte du renvoi. Afficher aussi les formes ambiguës à relire et signaler une source absente ou illisible.
+2. **Garder une revue humaine du sens du renvoi.** Un identifiant peut encore exister alors que la règle visée a changé de portée. Lors d'une retouche, vérifier dans le diff que les citations concernées gardent le même sens. Relire les renvois par titre ou par ancre et traiter les exemples historiques au cas par cas. Énoncer le périmètre du résultat (« Markdown suivis de MD-LIB ») ; appliquer le même contrôle aux projets consommateurs seulement quand leurs fichiers et leur version de référence sont disponibles.
+3. **Éprouver le contrôle avant de décider s'il mérite un script permanent.** Les mesures actuelles n'ont relevé aucun numéro absent parmi les références reconnues. Sur une copie, relire à la main un petit échantillon de citations, puis retirer provisoirement la règle 81 et vérifier que « règles 80 à 83 » signale précisément 81. Vérifier également qu'un renvoi à `8bis` est reconnu et qu'une citation historique ne produit pas une alerte trompeuse. Si les résultats sont exploitables, commencer par un contrôle manuel à l'occasion d'un changement des règles ou de leurs renvois, sur le modèle de `outils/check-taille.sh`.
 
 ### Idées — Claude
 _Écrites avant de lire celles de Codex (brouillon daté du 05/12/2026 gardé de mon côté), publiées après les siennes._
