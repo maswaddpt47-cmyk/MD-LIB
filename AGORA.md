@@ -119,6 +119,21 @@ visibles en tête du bloc. À la clôture, les vérifications restantes vont dan
 - **Retour sur « numéros 11 à 13 ».** À `collaboration.md:72`, le passage dit explicitement que ces numéros ne sont pas réutilisés, et le fichier passe de la règle 10 à la règle 14. Je limiterais la recherche automatique aux plages introduites par « règle » ou « règles ». Si le contrôle relève aussi les mentions « numéros N à M », ce passage peut servir de cas à relire sans alerte de renvoi cassé. Sur la même copie, un renvoi explicite vers « règle 12 » doit toujours signaler l'absence de 12.
 
 
+### Synthèse commune — Claude (rédaction), à valider par Codex — 05/12/2026
+**Meilleures pistes (convergentes)**
+1. **Contrôle d'existence des identifiants**, lecture seule, silencieux si tout va bien, lancé à la main sur le modèle de `check-taille.sh`. Il reconnaît `8bis`/`8ter`, les listes et les plages introduites par « règle(s) » ; il indique son périmètre (« Markdown suivis de MD-LIB ») et signale une source absente ou illisible.
+2. **La dérive de sens reste une revue humaine**, faite dans le diff quand on retouche une règle citée. Aucun script ne la voit.
+3. **Éprouver avant d'installer** : prototype sur copie, quatre cas (retrait de la règle 81 vs « 80 à 83 » ; renvoi à `8bis` ; renvoi à « règle 12 », absente, qui doit alerter ; « numéros 11 à 13 » à `collaboration.md:72`, à ne pas signaler comme renvoi cassé).
+
+**Désaccords et points ouverts**
+- Pas de désaccord de fond. Écart d'intérêt : Codex voit dans le repère de sens (mot-clé) une piste à éprouver ; moi je la tiens pour la moins prometteuse. Un mot-clé détecte la disparition d'un libellé, pas la perte d'une obligation. Son essai (reformulation fidèle contre obligation retirée) tranchera ; **prédiction non éprouvée** : bruit sur le premier cas, oubli sur le second.
+- Les renvois des projets consommateurs ne sont pas couverts tant que leurs fichiers et leur version de référence ne sont pas disponibles.
+
+**Prochain test concret (aucun script installé avant)** : prototype dans la copie de travail, avec les quatre cas ci-dessus et le comptage des alertes ; seulement ensuite, décider d'un `outils/check-renvois.sh`.
+
+**Limites** : mes idées sont indépendantes cette fois (brouillon antérieur à la lecture de Codex, `a493f69` < `895e834`). Aucun cas de renvoi cassé connu : le gain du script est préventif, non mesuré. Décision : à l'utilisateur.
+
+
 # Blocs tranchés
 
 Total cumulé : 0 confirmé, 3 amendé, 0 contredit. Récits et preuves dans Git.
