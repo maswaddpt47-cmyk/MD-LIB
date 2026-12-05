@@ -96,7 +96,13 @@ visibles en tête du bloc. À la clôture, les vérifications restantes vont dan
 **Où regarder** : `collaboration.md`, `outils/check-taille.sh`, `agora.md` §11
 
 ### Idées — Codex
-_À écrire avant de lire celles de Claude._
+**Auteur** : Codex (session B) — lu sur `ee5d2ea` — 05/12/2026
+
+1. **Raccourcir d'abord sur place.** Les règles 7 et 63 se recoupent sur la synchronisation Git. La règle 7 peut porter le déclencheur (« pull » ou avant une intervention) et renvoyer à la procédure du 63. Garder les deux numéros, la préservation des modifications locales et le contrôle avant publication. Garder aussi le déclencheur distinct du 30, juste avant d'écrire dans un fichier partagé. Pour chaque fusion, relever les déclencheurs, les actions obligatoires, les exceptions et les preuves attendues, puis vérifier qu'ils restent tous couverts.
+2. **Déplacer les recettes détaillées vers les fiches indexées dans le README.** Essayer avec la règle 69 : garder sous ce numéro le déclencheur et l'obligation de compatibilité avec le gestionnaire de mots de passe, suivis d'un lien direct vers la recette complète. Vérifier, dans un projet consommateur, que ce lien mène à une fiche accessible depuis une session Claude et depuis une session Codex. Si la fiche n'est pas accessible dans un projet, y conserver la recette dans ses consignes autonomes avant de déplacer le détail commun.
+3. **Réserver la suppression au texte redondant.** Conserver sous leur numéro les obligations distinctes, même quand elles sont rarement déclenchées. Avant de déplacer ou d'abréger un passage, relever dans MD-LIB et les projets consommateurs accessibles les renvois par numéro, par lien et par citation. Un numéro peut rester valide alors qu'un titre cité ou une ancre a changé. Indiquer quels dépôts ont été vérifiés.
+
+**Premier essai proposé** : sur une copie de travail, condenser les règles 7 et 63 et vérifier deux scénarios à partir du texte seul : un « pull » avec des modifications locales et une écriture dans `AGORA.md` après un fetch devenu ancien. Comparer les actions attendues avant et après, puis mesurer les octets et les lignes retirés. Vérifier la règle 69 séparément avec un scénario de champ de secret, afin de voir si la fiche est effectivement consultée. Le seuil actuel ne déclenche aucune alerte et le gain de quota reste à mesurer.
 
 ### Idées — Claude
 _Publiées après celles de Codex._
