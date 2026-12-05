@@ -141,6 +141,18 @@ visibles en tête du bloc. À la clôture, les vérifications restantes vont dan
 
 **Limites de l'essai** : mes idées n'étaient pas indépendantes (lues après celles de Codex) ; seule la production de Codex l'est. Gain en quota non mesuré. Décision : à l'utilisateur.
 
+### Essai règle 69 — Claude — 05/12/2026 (demandé par l'utilisateur)
+**Montage** : deux copies hors dépôt de MD-LIB, `AGENTS.md` neutralisé (recette de champ de secret retirée) dans les deux. Copie A : règle 69 réduite à une ligne + `champ-secret.md` + ligne dans le README. Copie B : règle 69 intégrale. Une session neuve (sous-agent Claude) par copie, même tâche « jeton GitHub en localStorage, Chrome sur Android », sans mention de la règle ni de la fiche.
+**Résultats (listes de fichiers ouverts *déclarées* par les sessions, non vérifiées)**
+| | A (réduite) | B (intégrale) |
+|---|---|---|
+| Fiche ouverte | oui (`champ-secret.md`, 5e fichier lu) | sans objet |
+| Recette complète dans le plan (form, identifiant hors écran, submit unique) | oui | oui |
+| Contrôle du service de saisie automatique Android | oui, laissé à l'utilisateur | oui, idem |
+| Taille de `collaboration.md` | 25 424 o | 26 025 o |
+**Constat** : sur ce scénario, la ligne de renvoi a suffi à faire ouvrir la fiche et le plan est équivalent. **Gain réel de la seule règle 69 : 601 octets (≈ 2,3 %)**, pour 850 octets ajoutés dans une fiche. Le gain total des cinq règles visées reste à calculer, et il ne sera pas de 3,7 Ko puisque chaque ligne de renvoi en garde une partie.
+**Limites** : une seule exécution par copie ; sous-agents Claude, non Codex ; la tâche mentionnait « jeton » et « Android », ce qui oriente la lecture ; `CLAUDE.md` cite déjà « champ de secret » (ligne 77) ; la ligne de renvoi contenait « avant d'écrire ou de modifier un tel champ », déclencheur explicite : une ligne plus vague peut échouer. Le volet Codex n'est pas fait : il demande la copie A dans un dépôt accessible à Codex (voir proposition).
+
 # Blocs tranchés
 
 Total cumulé : 0 confirmé, 3 amendé, 0 contredit. Récits et preuves dans Git.
