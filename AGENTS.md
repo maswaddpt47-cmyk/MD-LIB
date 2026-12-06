@@ -55,10 +55,17 @@ de `collaboration.md`, à appliquer selon les consignes explicites du projet.
   avec une raison ; préférer un connecteur fonctionnel, sans contourner un refus.
 - Continuer le travail indépendant d'une réponse manquante. Mettre les attentes
   longues en arrière-plan si l'outil le permet et rendre la main.
-- **Fin de tâche** : après les opérations et revues nécessaires, conclure par
-  une ligne distincte **✅ TÂCHE TERMINÉE**. Si un traitement bloque encore la
-  livraison, dire son état sans annoncer la fin. La tâche est le travail du
-  message, même si l'objectif d'ensemble reste ouvert (13/11/2026).
+- **Réponses courtes et simples** (règle 84 de `collaboration.md`, 06/12/2026) :
+  dix lignes au plus hors prompt à copier ; ni tableau, ni récapitulatif de ce
+  qui est déjà connu, ni option qui ne change pas la décision ; un seul sujet
+  par réponse ; détails seulement s'ils sont demandés. Si le propriétaire écrit
+  « court », trois lignes. **Dernière ligne utile : une seule action pour lui**,
+  « À faire : … » ou « Rien à faire ».
+- **Fin de tâche** : après les opérations et revues nécessaires, la toute
+  dernière ligne de la réponse, après « À faire », est **✅ TÂCHE TERMINÉE**.
+  Si un traitement bloque encore la livraison, dire son état sans annoncer la
+  fin. La tâche est le travail du message, même si l'objectif d'ensemble reste
+  ouvert (13/11/2026, précisé le 06/12/2026).
 
 ## Décisions, preuves et périmètre
 
