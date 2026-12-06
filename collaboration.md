@@ -423,6 +423,16 @@ script échoue. Un script en échec se corrige avant le commit, ou le message du
 commit le dit. Complète la règle 60 (sms-mail-multi, 27/11/2026 : commit fait alors
 que `check-archives.js` échouait ; corrigé avant tout envoi).
 
+**84.** Réponses courtes et simples, demande répétée du propriétaire (06/12/2026) :
+dix lignes au plus hors prompt à copier ; ni tableau, ni récapitulatif de ce qui
+est déjà connu, ni option qui ne change pas la décision ; un seul sujet par
+réponse ; preuves et détails seulement s'ils sont demandés. Un prompt à copier
+se donne seul, après une phrase. **Dernière ligne : une seule action pour le
+propriétaire** (« À faire : … » ou « Rien à faire »). La ligne « ✅ TÂCHE
+TERMINÉE » (règle 18) n'apparaît qu'à la toute fin de la conversation, jamais
+après une étape intermédiaire. Si le propriétaire écrit « court », répondre en
+trois lignes. Complète les règles 18 et 62.
+
 ## Côté utilisateur — repères utiles
 
 1. Donner le contexte temporel et les tentatives déjà faites dès le départ.
