@@ -443,6 +443,16 @@ ne jamais republier d'anciennes références (`--mirror`, `--all`, `--tags`), se
 (sms-mail-multi, 10/12/2026 : réponse AG-042 de Codex, commit `de79475`, poussée vers
 l'ancien dépôt supprimé, republiée par cherry-pick sur le nouveau).
 
+**86.** Données personnelles dans le conteneur : toute capture ou tout fichier
+joint contenant des données réelles (noms, téléphones, adresses, exports) est
+supprimé du conteneur **systématiquement**, dès qu'il a été signalé (règle 59),
+sans attendre que l'utilisateur le demande : dossiers `/root/.claude/uploads/`
+et copies d'images de la session, puis `ls` pour constater la suppression.
+Le dire en une ligne, avec le rappel que le contenu reste dans l'historique de
+la conversation. Ne jamais recopier ces données dans un fichier, un test, un
+commit ou un message (règle 82). Décision de l'utilisateur du 10/12/2026
+(capture de la liste « Pas de retour », sms-mail-multi).
+
 ## Côté utilisateur — repères utiles
 
 1. Donner le contexte temporel et les tentatives déjà faites dès le départ.
