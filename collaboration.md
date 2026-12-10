@@ -435,6 +435,14 @@ dire ce qui reste (demande du 06/12/2026, remplace la précision « seulement à
 fin de la conversation »). Si le propriétaire écrit « court », répondre en
 trois lignes. Complète les règles 18 et 62.
 
+**85.** Après la recréation d'un dépôt (suppression puis même nom, purge RGPD),
+tout clone d'assistant (Claude, Codex) refait un `git fetch` du nouveau dépôt avant
+d'écrire. Une réponse, un commit ou un bloc poussé vers l'ancien dépôt est perdu ;
+ne jamais republier d'anciennes références (`--mirror`, `--all`, `--tags`), seulement
+`main` par avance rapide, puis `git ls-remote` doit ne montrer que `main`
+(sms-mail-multi, 10/12/2026 : réponse AG-042 de Codex, commit `de79475`, poussée vers
+l'ancien dépôt supprimé, republiée par cherry-pick sur le nouveau).
+
 ## Côté utilisateur — repères utiles
 
 1. Donner le contexte temporel et les tentatives déjà faites dès le départ.
