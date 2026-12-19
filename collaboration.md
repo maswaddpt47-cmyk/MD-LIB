@@ -453,6 +453,25 @@ la conversation. Ne jamais recopier ces données dans un fichier, un test, un
 commit ou un message (règle 82). Décision de l'utilisateur du 10/12/2026
 (capture de la liste « Pas de retour », sms-mail-multi).
 
+**87.** Une commande à exécuter se donne **seule dans un bloc de code**, jamais
+au milieu d'une phrase : l'utilisateur la copie telle quelle, sans retaper (06/12 et
+18/12/2026 : une commande écrite dans une phrase, `-u ~/mdp.txt` collé sans `shred`,
+demande répétée trois fois dans la journée). Complète la règle 84.
+
+**88.** Rotation de secrets : tester le nouveau secret **côté serveur, sans l'afficher**
+(connexion MySQL ou lecture de la config avec longueur et OK/ÉCHEC) avant d'effacer
+tout fichier temporaire qui le contient. Le secret saisi dans le mauvais champ
+(un mot de passe collé dans le champ « utilisateur ») s'est vu ainsi, après plusieurs
+déploiements en échec (ATELIERS, 18/12/2026). Un secret affiché par erreur dans la
+conversation est considéré comme exposé et renouvelé.
+
+**89.** Après un changement voulu (rotation, déplacement, migration), annoncer
+d'avance les alertes de surveillance qu'il va provoquer et **jusqu'à quand**
+(fenêtre de contrôle glissante), pour ne pas laisser un voyant rouge masquer une vraie
+alerte (ATELIERS, 18/12/2026 : « ~/.ssh modifié depuis le 16/12 » rouge jusqu'au
+20/12 après la rotation de la clé SSH ; `authorized_keys` vide lu comme « lecture
+impossible » jusqu'à correction du script).
+
 ## Côté utilisateur — repères utiles
 
 1. Donner le contexte temporel et les tentatives déjà faites dès le départ.

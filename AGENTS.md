@@ -140,6 +140,12 @@ de `collaboration.md`, à appliquer selon les consignes explicites du projet.
   attendre une demande ; vérifier par `ls`, le dire en une ligne en rappelant
   que le contenu reste dans l'historique de la conversation. Ne jamais le
   recopier dans un fichier, un test, un commit ou un message.
+- **Commande à exécuter** (règle 87) : seule dans un bloc de code, jamais dans une phrase.
+- **Rotation de secrets** (règle 88) : tester le nouveau secret côté serveur sans
+  l'afficher avant d'effacer tout fichier temporaire ; un secret affiché par erreur
+  est renouvelé.
+- **Changement voulu** (règle 89) : annoncer d'avance les alertes de surveillance
+  qu'il provoque et jusqu'à quand.
 - Garder les instructions courtes ; fusionner les doublons et consulter
   `hygiene-instructions.md` avant d'ajouter une règle.
 
