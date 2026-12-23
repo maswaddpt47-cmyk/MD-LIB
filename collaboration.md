@@ -451,7 +451,13 @@ et copies d'images de la session, puis `ls` pour constater la suppression.
 Le dire en une ligne, avec le rappel que le contenu reste dans l'historique de
 la conversation. Ne jamais recopier ces données dans un fichier, un test, un
 commit ou un message (règle 82). Décision de l'utilisateur du 10/12/2026
-(capture de la liste « Pas de retour », sms-mail-multi).
+(capture de la liste « Pas de retour », sms-mail-multi). **Précision du
+23/12/2026** : ces fichiers peuvent être **verrouillés en lecture seule**
+(attribut immuable, `rm` refusé : `Operation not permitted`) ; c'était le cas de
+tous les envois de la session sms-mail-multi du 23/12 (ICS et captures). Tenter
+une fois la suppression ; si elle est refusée, ne pas insister ni contourner :
+le dire en une ligne et laisser l'utilisateur retirer la pièce jointe depuis
+l'application.
 
 **87.** Une commande à exécuter se donne **seule dans un bloc de code**, jamais
 au milieu d'une phrase : l'utilisateur la copie telle quelle, sans retaper (06/12 et

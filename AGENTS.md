@@ -140,6 +140,9 @@ de `collaboration.md`, à appliquer selon les consignes explicites du projet.
   attendre une demande ; vérifier par `ls`, le dire en une ligne en rappelant
   que le contenu reste dans l'historique de la conversation. Ne jamais le
   recopier dans un fichier, un test, un commit ou un message.
+  Si la suppression est refusée (fichier verrouillé en lecture seule, constaté
+  le 23/12/2026), ne pas insister : le dire en une ligne, l'utilisateur retire la
+  pièce jointe depuis l'application.
 - **Commande à exécuter** (règle 87) : seule dans un bloc de code, jamais dans une phrase.
 - **Rotation de secrets** (règle 88) : tester le nouveau secret côté serveur sans
   l'afficher avant d'effacer tout fichier temporaire ; un secret affiché par erreur
