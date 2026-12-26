@@ -478,6 +478,18 @@ alerte (ATELIERS, 18/12/2026 : « ~/.ssh modifié depuis le 16/12 » rouge jusqu
 20/12 après la rotation de la clé SSH ; `authorized_keys` vide lu comme « lecture
 impossible » jusqu'à correction du script).
 
+**90.** Un secret ou une clé renouvelé est propre à chaque dépôt : avant de
+conclure à la fin d'une rotation, lister les dépôts qui s'en servent (recherche
+du nom du secret dans leurs workflows) et vérifier un passage réel de chacun
+(ATELIERS, 18-20/12/2026 : la clé SSH d'`ateliers-backups` n'avait pas suivi la
+rotation ; copie hors site en échec pendant 2 jours, 6 passages).
+
+**91.** Avant de donner une commande à copier, établir le shell de l'utilisateur
+(cmd, PowerShell, terminal Linux) et la donner dans cette syntaxe ; nommer aussi
+le fichier ou la valeur que la commande produit quand l'utilisateur doit en
+coller le résultat (ATELIERS, 20/12/2026 : commande PowerShell donnée dans cmd,
+puis empreinte collée à la place de la clé publique). Complète la règle 87.
+
 ## Côté utilisateur — repères utiles
 
 1. Donner le contexte temporel et les tentatives déjà faites dès le départ.
