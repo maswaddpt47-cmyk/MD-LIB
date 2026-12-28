@@ -105,3 +105,18 @@ Dépôt public : ni donnée d'usager, ni secret, ni nouveau nom de dépôt priv�
 | GDINV2 | GDINV2 | Codex Plus Michel | GDINV2 | 25/12/2026 23:57 | Inconnu |
 | WoocLight | WOOCLIGHT NVLLE CHARTE | Codex Plus Michel | PAPPERBOARD | 20/12/2026 20:32 | Inconnu |
 | Brainstorming, AGORA | Choisir entre brainstorming et Agora | Codex Plus Michel | MD-LIB | 05/12/2026 19:26 | Inconnu |
+| Répertoire des sessions | Ajout sessions au répertoire | Codex Plus Aldayaa | MD-LIB | 28/12/2026 | Ouvert |
+| Concertation Cap 47 | Prise de connaissance du document | Codex Plus Aldayaa | MD-LIB | 11/12/2026 | Inconnu |
+| Passations / paramètres | Accéder aux instructions personnalisées | Codex Plus Aldayaa | MD-LIB, un dépôt privé | 23/11/2026 | Inconnu |
+| Passations | Reprise du projet (nom du dépôt privé masqué) | Codex Plus Aldayaa | Un dépôt privé | 23/11/2026 | Inconnu |
+| Passations | Test reprise intercomptes | Codex Plus Aldayaa | Un dépôt privé | Inconnue | Inconnu |
+| Reporting | Adapter le prompt au dépôt | Codex Plus Aldayaa | Un dépôt privé, PILOTAGE-PORTFOLIO | Inconnue | Inconnu |
+| Pilotage | Application R13 systématique | Codex Plus Aldayaa | PILOTAGE-PORTFOLIO | 23/11/2026 | Inconnu |
+| Reporting | Contrôle reprise projet | Codex Plus Aldayaa | Un dépôt privé | 23/11/2026 | Inconnu |
+| Pilotage | Reprise du portefeuille GitHub | Codex Plus Aldayaa | PILOTAGE-PORTFOLIO | 23/11/2026 | Inconnu |
+| Rédaction de mail | réécrit moi ce mail (titre abrégé et neutralisé) | Codex Plus Aldayaa | Aucun dépôt identifié | 16/12/2026 | Inconnu (archivée) |
+| SMS-mail | SMS MULTI | Codex Plus Aldayaa | Non vérifié | 11/12/2026 | Inconnu (archivée) |
+| Ateliers | ALWAYSDATA ATELIERS | Codex Plus Aldayaa | Non vérifié | 29/11/2026 | Inconnu (archivée) |
+| Passations | Reprise du projet | Codex Plus Aldayaa | MD-LIB, un dépôt privé | 23/11/2026 | Inconnu (archivée) |
+
+**Complément du 28/12/2026 — Codex Plus Aldayaa :** sessions du compte visibles dans les récents, les projets et les archives de l'interface en mode Codex ; la recherche étiquette des échanges antérieurs « ChatGPT », sans preuve de leur mode de création Codex. L'inventaire couvre les sessions avec contenu retrouvées, dont quatre archivées ; une conversation vide « New chat » est exclue. Les dates correspondent aux derniers échanges connus ou à la date de mise à jour affichée des archives ; données manquantes indiquées comme inconnues ou non vérifiées. Deux titres ont été neutralisés pour préserver la confidentialité. La mention introductive « Codex Plus Aldayaa non listé » correspond à l'état antérieur à cet ajout.
