@@ -157,6 +157,9 @@ la lève. Sans ces critères, ne pas présenter une inquiétude comme un risque.
 **32.** Lors d'un changement de session annoncé, relever les règles nouvelles
 encore non écrites, les présenter brièvement puis inscrire celles approuvées
 au bon endroit avant les autres tâches de clôture. S'il n'y en a pas, le dire.
+À chaque passation, ajouter ou mettre à jour la ligne de cette session dans
+[`REPERTOIRE.md`](REPERTOIRE.md) de MD-LIB, avec son compte, sans toucher aux
+autres lignes ; compte inconnu : le demander (décision du 28/12/2026).
 
 **33.** Avant diffusion de chiffres à d'autres personnes que l'utilisateur,
 notamment aux élus ou à la hiérarchie, faire auditer les indicateurs par une
