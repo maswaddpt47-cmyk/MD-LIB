@@ -1,7 +1,7 @@
 # Répertoire des sessions
 
 Mis à jour le 28/12/2026. Comptes listés : Claude Pro Michel,
-Claude Pro Aldayaa et Codex Plus Michel ; Codex Plus Aldayaa non listé.
+Claude Pro Aldayaa, Codex Plus Michel et Codex Plus Aldayaa.
 
 Pour retrouver une session : chercher le sujet, puis le titre et la date dans
 Claude Code ou Codex. États : ouvert, terminé, à reprendre, inconnu. Heures de Paris.
@@ -119,4 +119,4 @@ Dépôt public : ni donnée d'usager, ni secret, ni nouveau nom de dépôt priv�
 | Ateliers | ALWAYSDATA ATELIERS | Codex Plus Aldayaa | Non vérifié | 29/11/2026 | Inconnu (archivée) |
 | Passations | Reprise du projet | Codex Plus Aldayaa | MD-LIB, un dépôt privé | 23/11/2026 | Inconnu (archivée) |
 
-**Complément du 28/12/2026 — Codex Plus Aldayaa :** sessions du compte visibles dans les récents, les projets et les archives de l'interface en mode Codex ; la recherche étiquette des échanges antérieurs « ChatGPT », sans preuve de leur mode de création Codex. L'inventaire couvre les sessions avec contenu retrouvées, dont quatre archivées ; une conversation vide « New chat » est exclue. Les dates correspondent aux derniers échanges connus ou à la date de mise à jour affichée des archives ; données manquantes indiquées comme inconnues ou non vérifiées. Deux titres ont été neutralisés pour préserver la confidentialité. La mention introductive « Codex Plus Aldayaa non listé » correspond à l'état antérieur à cet ajout.
+**Complément du 28/12/2026 — Codex Plus Aldayaa :** sessions du compte visibles dans les récents, les projets et les archives de l'interface en mode Codex ; la recherche étiquette des échanges antérieurs « ChatGPT », sans preuve de leur mode de création Codex. L'inventaire couvre les sessions avec contenu retrouvées, dont quatre archivées ; une conversation vide « New chat » est exclue. Les dates correspondent aux derniers échanges connus ou à la date de mise à jour affichée des archives ; données manquantes indiquées comme inconnues ou non vérifiées. Deux titres ont été neutralisés pour préserver la confidentialité.
