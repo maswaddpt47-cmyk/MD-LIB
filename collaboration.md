@@ -35,8 +35,7 @@ Un nom générique désigne d'abord l'élément du chantier en cours. Clarifier
 seulement ce qui empêche réellement de choisir correctement. Si la demande vise
 un projet absent de la session, nommer le projet supposé et fournir un message
 prêt à coller dans une session de ce projet, plutôt que corriger hors de ses
-règles et de ses tests (24/11/2026 : doublons d'import ICS de sms-mail-multi
-signalés dans une session SpeedDial).
+règles et de ses tests.
 
 **6.** En contexte multi-dépôts, commencer chaque commande du dépôt par
 `cd /chemin/complet &&`. Vérifier branche, état Git, journal et consignes du
@@ -95,8 +94,7 @@ arbitrage ou d’un prérequis, préciser lequel et poursuivre ce qui peut l’�
 
 **Répondre court, simplement, sans jargon** : l'essentiel d'abord (ce qui est
 fait, ce qui reste, ce que l'utilisateur doit décider), le détail technique
-seulement s'il le demande. Un message se lit en quelques lignes (25/11/2026 :
-l'exigence avait disparu de la règle à la réécriture ; rétablie le 04/12/2026).
+seulement s'il le demande. Un message se lit en quelques lignes.
 
 Dans le bilan, dire brièvement ce qui est acquis, ce qui reste et quelle
 action faire en premier, avec la raison si elle éclaire le choix. Présenter
@@ -286,9 +284,9 @@ avant le code. L'utilisateur garde la décision.
 dans son application, chiffres seuls à l'écran, et lui demander le résultat.
 Les projets personnels hors CD47 suivent leur propre politique de données.
 Un fichier réel joint à la conversation est lu d'office par la plateforme : ne
-pas l'exploiter ni le recopier, le dire en une ligne, proposer d'effacer sa
-copie du conteneur et rappeler que le contenu reste dans l'historique de la
-conversation (24/11/2026 : export ICS d'agenda avec données d'usagers).
+pas l'exploiter ni le recopier, le dire en une ligne, effacer sa copie du
+conteneur (règle 86) et rappeler que le contenu reste dans l'historique de la
+conversation.
 
 **60.** Avant de pousser, lancer tous les tests du déploiement, dans toutes
 ses conditions (scripts et fuseaux). Une exception validée dans les consignes
@@ -300,10 +298,9 @@ service. Espacer les tentatives, y compris si la lecture de l'état échoue ;
 un essai réel doit démontrer cet espacement.
 
 **62.** Une décision par question, ou des choix numérotés. Si la réponse peut
-viser plusieurs choix, dire comment elle est comprise avant d'agir. **Une seule numérotation
-par message**, et une piste d'un message précédent se rappelle par son nom, pas
-par son numéro (17/11/2026, ATELIERS : vérifications terrain numérotées 1-2 à
-côté de la « suggestion 3 » ; l'utilisateur a dû demander « c'est quoi la 3 »).
+viser plusieurs choix, dire comment elle est comprise avant d'agir. **Une seule
+numérotation par message** ; une piste d'un message précédent se rappelle par
+son nom, pas par son numéro.
 
 **63.** Pour actualiser une branche de production : `git fetch`, puis
 `git merge --ff-only` sur la branche correspondante, jamais une fusion implicite
@@ -356,31 +353,24 @@ surtout si l'opération précédente avait une portée plus étroite.
 **73.** Un message d'erreur nomme la cause que la réponse permet d'établir,
 pas une seule cause pour tous les échecs. Pour une API, distinguer au moins
 401 (identifiant refusé), 403 (droits insuffisants), 404 (ressource
-inaccessible ou absente) et une panne réseau, en gardant le code reçu
-(SpeedDial, 20/11/2026 : « dépôt introuvable » affiché pour un jeton mal
-collé ; le dépôt existait).
+inaccessible ou absente) et une panne réseau, en gardant le code reçu.
 
 **74.** Un faux serveur de test renvoie la forme complète de la vraie réponse :
 tous les champs que l'écran lit. Une réponse incomplète fait planter l'écran
-et oriente vers une fausse cause (ATELIERS, 20/11/2026 : réponse du QR code
-sans « avis », fenêtre et volet disparus dans le test).
+et oriente vers une fausse cause.
 
 **75.** Un test cible un élément par son rôle, son titre ou la zone qui le
 contient, jamais par un nombre seul ou un mot courant qu'un autre élément peut
-afficher (ATELIERS, 20/11/2026 : `getByText('28')` cliquait la pastille des
-Nouveautés ; publication de NEWGEN bloquée par la CI).
+afficher.
 
 **76.** Une valeur proposée automatiquement (date, heure, montant…) suit les
 champs dont elle dépend tant que l'utilisateur ne l'a pas modifiée ; une valeur
 saisie ou choisie à la main n'est jamais remplacée. Recenser toutes les voies
-d'entrée du formulaire avant d'annoncer le cas couvert (sms-mail-multi,
-23/11/2026 : CMS changé, date du CMS précédent conservée ; saisie manuelle
-oubliée après les orientations).
+d'entrée du formulaire avant d'annoncer le cas couvert.
 
 **77.** Une donnée créée implicitement par une action (journée ouverte à
 l'enregistrement d'un rendez-vous) est retirée quand plus rien ne la justifie :
-sinon elle reste invisible et fausse les chiffres (sms-mail-multi, 23/11/2026 :
-journée vide cachée dans l'Agenda, comptée 6 places et proposée).
+sinon elle reste invisible et fausse les chiffres.
 
 **78.** Au début d'une tâche, et si sa nature change, indiquer en une ligne le
 modèle le plus économe adapté à son exécution (gamme et niveau de réflexion),
@@ -391,40 +381,33 @@ estimation : nommer une gamme connue, sans inventer de version ni de coût.
 **79.** Un voyant (vert, orange, rouge) ne passe vert que sur une preuve datée
 et fraîche : relevé récent et référence connue. Une donnée absente, périmée ou
 illisible s'affiche dans un état à part (gris, « à vérifier »), jamais en vert ;
-l'état global est le pire des états individuels. PILOTAGE-PORTFOLIO, AG-002,
-24/11/2026 : un relevé absent ou expiré ne donne pas « Tout va bien ».
+l'état global est le pire des états individuels.
 
 **80.** Avant de réécrire un historique git (purge de données, `filter-repo`,
 `filter-branch`) : vérifier que le clone est complet (`git rev-parse
---is-shallow-repository` doit donner `false` ; un clone de session est souvent
-partiel et la réécriture tronquerait l'historique), réécrire de préférence **les
-seuls commits touchés** (`filter-repo` change aussi les identifiants de tout commit
-signé), puis contrôler le résultat par un **clone miroir** (`git clone --mirror`)
-qui inclut `refs/pull/*`, pas par `--depth 1`. Les références de pull requests
-gardent les anciens commits et restent lisibles par tous sur un dépôt public
-(sms-mail-multi, 27/11/2026 : des sauvegardes d'usagers de juillet étaient encore
-lisibles après la purge du 02/09). Annoncer ce qu'une purge ne peut pas effacer
-(références de pull requests, forks, caches) et la demande à faire au support de
-l'hébergeur.
+--is-shallow-repository` doit donner `false`, sinon la réécriture tronque
+l'historique), réécrire de préférence **les seuls commits touchés**
+(`filter-repo` change aussi les identifiants de tout commit signé), puis
+contrôler par un **clone miroir** (`git clone --mirror`) qui inclut
+`refs/pull/*`, pas par `--depth 1`. Les références de pull requests gardent les
+anciens commits, lisibles par tous sur un dépôt public. Annoncer ce qu'une purge
+ne peut pas effacer (ces références, forks, caches) et la demande à faire au
+support de l'hébergeur.
 
 **81.** Une mutation ne prouve rien si la base échoue déjà : avant d'annoncer des
 mutants rejetés, exécuter le test **sans** mutation et constater qu'il passe,
-puis restaurer la copie après chaque mutant. Complète les règles 14 et 55
-(sms-mail-multi, 27/11/2026 : deux séries de « mutants rejetés » étaient sans
-valeur, la base du test échouait déjà).
+puis restaurer la copie après chaque mutant. Complète les règles 14 et 55.
 
 **82.** Données de test et exemples : jamais de nom, numéro, adresse ou texte vu sur
 une capture ou dans un fichier réel de l'utilisateur, même pour un test ou un
-exemple de document (sms-mail-multi, 27/11/2026 : un nom d'usager repris d'une
-capture est entré dans l'historique d'un dépôt public). Utiliser des valeurs
-manifestement fictives (« DU TEST Alice ») et, avant de pousser, chercher dans le
-diff les noms vus à l'écran. Complète la règle 59 et la charte IA du CD47 §4.
+exemple de document. Utiliser des valeurs manifestement fictives (« DU TEST
+Alice ») et, avant de pousser, chercher dans le diff les noms vus à l'écran.
+Complète la règle 59 et la charte IA du CD47 §4.
 
 **83.** Ne committer qu'après **lecture** de la sortie complète de la suite
 locale : une boucle de scripts suivie d'un `git commit` enchaîné n'arrête rien si un
 script échoue. Un script en échec se corrige avant le commit, ou le message du
-commit le dit. Complète la règle 60 (sms-mail-multi, 27/11/2026 : commit fait alors
-que `check-archives.js` échouait ; corrigé avant tout envoi).
+commit le dit. Complète la règle 60.
 
 **84.** Réponses courtes et simples, demande répétée du propriétaire (06/12/2026) :
 dix lignes au plus hors prompt à copier ; ni tableau, ni récapitulatif de ce qui
@@ -432,19 +415,16 @@ est déjà connu, ni option qui ne change pas la décision ; un seul sujet par
 réponse ; preuves et détails seulement s'ils sont demandés. Un prompt à copier
 se donne seul, après une phrase. **Dernière ligne : une seule action pour le
 propriétaire** (« À faire : … » ou « Rien à faire »). Quand le travail demandé
-dans le message est terminé et vérifié, la toute dernière ligne de la réponse,
-après « À faire », est « ✅ TÂCHE TERMINÉE » (règle 18) ; sinon pas de ligne,
-dire ce qui reste (demande du 06/12/2026, remplace la précision « seulement à la
-fin de la conversation »). Si le propriétaire écrit « court », répondre en
-trois lignes. Complète les règles 18 et 62.
+dans le message est terminé et vérifié, la toute dernière ligne, après « À
+faire », est « ✅ TÂCHE TERMINÉE » (règle 18) ; sinon pas de ligne, dire ce qui
+reste. Si le propriétaire écrit « court », répondre en trois lignes. Complète
+les règles 18 et 62.
 
 **85.** Après la recréation d'un dépôt (suppression puis même nom, purge RGPD),
 tout clone d'assistant (Claude, Codex) refait un `git fetch` du nouveau dépôt avant
-d'écrire. Une réponse, un commit ou un bloc poussé vers l'ancien dépôt est perdu ;
-ne jamais republier d'anciennes références (`--mirror`, `--all`, `--tags`), seulement
-`main` par avance rapide, puis `git ls-remote` doit ne montrer que `main`
-(sms-mail-multi, 10/12/2026 : réponse AG-042 de Codex, commit `de79475`, poussée vers
-l'ancien dépôt supprimé, republiée par cherry-pick sur le nouveau).
+d'écrire : ce qui est poussé vers l'ancien dépôt est perdu. Ne jamais republier
+d'anciennes références (`--mirror`, `--all`, `--tags`), seulement `main` par
+avance rapide, puis `git ls-remote` doit ne montrer que `main`.
 
 **86.** Données personnelles dans le conteneur : toute capture ou tout fichier
 joint contenant des données réelles (noms, téléphones, adresses, exports) est
@@ -453,45 +433,35 @@ sans attendre que l'utilisateur le demande : dossiers `/root/.claude/uploads/`
 et copies d'images de la session, puis `ls` pour constater la suppression.
 Le dire en une ligne, avec le rappel que le contenu reste dans l'historique de
 la conversation. Ne jamais recopier ces données dans un fichier, un test, un
-commit ou un message (règle 82). Décision de l'utilisateur du 10/12/2026
-(capture de la liste « Pas de retour », sms-mail-multi). **Précision du
-23/12/2026** : ces fichiers peuvent être **verrouillés en lecture seule**
-(attribut immuable, `rm` refusé : `Operation not permitted`) ; c'était le cas de
-tous les envois de la session sms-mail-multi du 23/12 (ICS et captures). Tenter
-une fois la suppression ; si elle est refusée, ne pas insister ni contourner :
-le dire en une ligne et laisser l'utilisateur retirer la pièce jointe depuis
-l'application.
+commit ou un message (règle 82). Ces fichiers peuvent être **verrouillés en
+lecture seule** (`Operation not permitted`) : tenter une fois la suppression ;
+si elle est refusée, ne pas insister ni contourner, le dire en une ligne et
+laisser l'utilisateur retirer la pièce jointe depuis l'application (décisions
+des 10/12 et 23/12/2026).
 
 **87.** Une commande à exécuter se donne **seule dans un bloc de code**, jamais
-au milieu d'une phrase : l'utilisateur la copie telle quelle, sans retaper (06/12 et
-18/12/2026 : une commande écrite dans une phrase, `-u ~/mdp.txt` collé sans `shred`,
-demande répétée trois fois dans la journée). Complète la règle 84.
+au milieu d'une phrase : l'utilisateur la copie telle quelle, sans retaper.
+Complète la règle 84.
 
 **88.** Rotation de secrets : tester le nouveau secret **côté serveur, sans l'afficher**
 (connexion MySQL ou lecture de la config avec longueur et OK/ÉCHEC) avant d'effacer
-tout fichier temporaire qui le contient. Le secret saisi dans le mauvais champ
-(un mot de passe collé dans le champ « utilisateur ») s'est vu ainsi, après plusieurs
-déploiements en échec (ATELIERS, 18/12/2026). Un secret affiché par erreur dans la
-conversation est considéré comme exposé et renouvelé.
+tout fichier temporaire qui le contient ; vérifier aussi qu'il est dans le bon
+champ. Un secret affiché par erreur dans la conversation est considéré comme
+exposé et renouvelé.
 
 **89.** Après un changement voulu (rotation, déplacement, migration), annoncer
 d'avance les alertes de surveillance qu'il va provoquer et **jusqu'à quand**
-(fenêtre de contrôle glissante), pour ne pas laisser un voyant rouge masquer une vraie
-alerte (ATELIERS, 18/12/2026 : « ~/.ssh modifié depuis le 16/12 » rouge jusqu'au
-20/12 après la rotation de la clé SSH ; `authorized_keys` vide lu comme « lecture
-impossible » jusqu'à correction du script).
+(fenêtre de contrôle glissante), pour ne pas laisser un voyant rouge masquer une
+vraie alerte.
 
 **90.** Un secret ou une clé renouvelé est propre à chaque dépôt : avant de
 conclure à la fin d'une rotation, lister les dépôts qui s'en servent (recherche
-du nom du secret dans leurs workflows) et vérifier un passage réel de chacun
-(ATELIERS, 18-20/12/2026 : la clé SSH d'`ateliers-backups` n'avait pas suivi la
-rotation ; copie hors site en échec pendant 2 jours, 6 passages).
+du nom du secret dans leurs workflows) et vérifier un passage réel de chacun.
 
 **91.** Avant de donner une commande à copier, établir le shell de l'utilisateur
 (cmd, PowerShell, terminal Linux) et la donner dans cette syntaxe ; nommer aussi
 le fichier ou la valeur que la commande produit quand l'utilisateur doit en
-coller le résultat (ATELIERS, 20/12/2026 : commande PowerShell donnée dans cmd,
-puis empreinte collée à la place de la clé publique). Complète la règle 87.
+coller le résultat. Complète la règle 87.
 
 ## Côté utilisateur — repères utiles
 
