@@ -1,10 +1,14 @@
 # Répertoire des sessions
 
-Mis à jour le 28/12/2026. Comptes listés : Claude Pro Michel et
-Claude Pro Aldayaa ; les sessions des comptes Codex ne sont pas listées.
+Mis à jour le 28/12/2026. Comptes listés : Claude Pro Michel,
+Claude Pro Aldayaa et Codex Plus Michel ; Codex Plus Aldayaa non listé.
 
 Pour retrouver une session : chercher le sujet, puis le titre et la date dans
-Claude Code. États : ouvert, terminé, à reprendre, inconnu. Heures de Paris.
+Claude Code ou Codex. États : ouvert, terminé, à reprendre, inconnu. Heures de Paris.
+Pour Codex Plus Michel : sessions visibles dans les récents et la recherche
+au 28/12/2026 ; les sessions archivées ne sont pas vérifiées. La dernière activité
+correspond au dernier horodatage visible, et seuls les dépôts principaux
+identifiés sont mentionnés.
 Comptes : Claude Pro Michel, Claude Pro Aldayaa, Codex Plus Michel, Codex Plus
 Aldayaa (jamais d'e-mail ici). « Archivée » : session
 archivée dans Claude Code, sans preuve que le travail soit terminé.
@@ -93,3 +97,11 @@ Dépôt public : ni donnée d'usager, ni secret, ni nouveau nom de dépôt priv�
 | MD-LIB | Hook verification | Claude Pro Aldayaa | MD-LIB | 30/10/2026 21:47 | Inconnu (archivée) |
 | MD-LIB | Injecter markdown dans md lib | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 02/09/2026 13:19 | Inconnu (archivée) |
 | MD-LIB | Git workflow improvements | Claude Pro Aldayaa | SMS-mail, REP_PEDA | 21/06/2026 21:13 | Inconnu (archivée) |
+| Pilotage | PILOTAGE | Codex Plus Michel | PILOTAGE-PORTFOLIO | 02/12/2026 19:59 | Inconnu |
+| SMS-mail | SMS MULTI | Codex Plus Michel | sms-mail-multi | 23/12/2026 12:08 | Inconnu |
+| Ateliers | ATELIERS ALWAYSDATA | Codex Plus Michel | ATELIERS_NEWGEN | 20/12/2026 09:07 | Inconnu |
+| Reporting | REPORTING ATTEE | Codex Plus Michel | suivi-accompagnements | 18/12/2026 09:12 | Inconnu |
+| Reporting | MENTI ANALYZER | Codex Plus Michel | MentiAnalyser | Inconnue | Inconnu |
+| GDINV2 | GDINV2 | Codex Plus Michel | GDINV2 | 25/12/2026 23:57 | Inconnu |
+| WoocLight | WOOCLIGHT NVLLE CHARTE | Codex Plus Michel | PAPPERBOARD | 20/12/2026 20:32 | Inconnu |
+| Brainstorming, AGORA | Choisir entre brainstorming et Agora | Codex Plus Michel | MD-LIB | 05/12/2026 19:26 | Inconnu |
