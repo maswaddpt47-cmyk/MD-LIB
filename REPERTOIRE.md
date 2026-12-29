@@ -147,14 +147,14 @@ Dépôt public : ni donnée d'usager, ni secret, ni nouveau nom de dépôt priv�
 | MD-LIB | [Hook verification](https://claude.ai/code/session_0199YP2GyZB3xTkch11nwDx3) | Claude Pro Aldayaa | MD-LIB | 30/10/2026 21:47 | Inconnu (archivée) |
 | MD-LIB | [Injecter markdown dans md lib](https://claude.ai/code/session_01Fvnk2hTrXS8Z6pGr4evWJi) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 02/09/2026 13:19 | Inconnu (archivée) |
 | MD-LIB | [Git workflow improvements](https://claude.ai/code/session_01MwmarbGRSSrTWkVQi44m1A) | Claude Pro Aldayaa | SMS-mail, REP_PEDA | 21/06/2026 21:13 | Inconnu (archivée) |
-| Pilotage | PILOTAGE | Codex Plus Michel | PILOTAGE-PORTFOLIO | 02/12/2026 19:59 | Inconnu |
-| SMS-mail | SMS MULTI | Codex Plus Michel | sms-mail-multi | 23/12/2026 12:08 | Inconnu |
-| Ateliers | ATELIERS ALWAYSDATA | Codex Plus Michel | ATELIERS_NEWGEN | 20/12/2026 09:07 | Inconnu |
-| Reporting | REPORTING ATTEE | Codex Plus Michel | suivi-accompagnements | 18/12/2026 09:12 | Inconnu |
-| Reporting | MENTI ANALYZER | Codex Plus Michel | MentiAnalyser | Inconnue | Inconnu |
-| GDINV2 | GDINV2 | Codex Plus Michel | GDINV2 | 25/12/2026 23:57 | Inconnu |
-| WoocLight | WOOCLIGHT NVLLE CHARTE | Codex Plus Michel | PAPPERBOARD | 20/12/2026 20:32 | Inconnu |
-| Brainstorming, AGORA | Choisir entre brainstorming et Agora | Codex Plus Michel | MD-LIB | 05/12/2026 19:26 | Inconnu |
+| Pilotage | [PILOTAGE](codex://threads/6b084dbf-30dc-83eb-ac2b-99b0b6be8075) | Codex Plus Michel | PILOTAGE-PORTFOLIO | 02/12/2026 19:59 | Inconnu |
+| SMS-mail | [SMS MULTI](codex://threads/6afb6239-a8f4-8191-a813-211ffe96604c) | Codex Plus Michel | sms-mail-multi | 23/12/2026 12:08 | Inconnu |
+| Ateliers | [ATELIERS ALWAYSDATA](codex://threads/6b0163e3-6658-83ed-ad3d-10e22c95a04a) | Codex Plus Michel | ATELIERS_NEWGEN | 20/12/2026 09:07 | Inconnu |
+| Reporting | [REPORTING ATTEE](codex://threads/6b1083d7-0eac-83eb-aa1b-158464ab5049) | Codex Plus Michel | suivi-accompagnements | 18/12/2026 09:12 | Inconnu |
+| Reporting | [MENTI ANALYZER](codex://threads/6b044f63-e3ec-83eb-a9ef-205f824d807d) | Codex Plus Michel | MentiAnalyser | Inconnue | Inconnu |
+| GDINV2 | [GDINV2](codex://threads/01a18e66-cfd5-77d8-a8f3-bd7749f5806e) | Codex Plus Michel | GDINV2 | 25/12/2026 23:57 | Inconnu |
+| WoocLight | [WOOCLIGHT NVLLE CHARTE](codex://threads/6afb63a0-69bc-8191-83f0-0c1f311ef04c) | Codex Plus Michel | PAPPERBOARD | 20/12/2026 20:32 | Inconnu |
+| Brainstorming, AGORA | [Choisir entre brainstorming et Agora](codex://threads/6b13cd78-4794-83eb-9d9f-1b0f91127056) | Codex Plus Michel | MD-LIB | 05/12/2026 19:26 | Inconnu |
 | Répertoire des sessions | [Ajout sessions au répertoire](https://chatgpt.com/g/g-p-6b3234ab699c819198c3ca9c43b704c1/c/6b3234b2-94a8-83eb-ad04-ab803881280b) | Codex Plus Aldayaa | MD-LIB | 28/12/2026 | Ouvert |
 | Concertation Cap 47 | [Prise de connaissance du document](https://chatgpt.com/c/6b1c29e4-7078-83eb-b4d3-9086c7a83867) | Codex Plus Aldayaa | MD-LIB | 11/12/2026 | Inconnu |
 | Passations / paramètres | [Accéder aux instructions personnalisées](https://chatgpt.com/c/6b04a937-bdcc-83ed-a42b-846131cbbef5) | Codex Plus Aldayaa | MD-LIB, un dépôt privé | 23/11/2026 | Inconnu |
