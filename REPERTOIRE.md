@@ -81,72 +81,72 @@ Dépôt public : ni donnée d'usager, ni secret, ni nouveau nom de dépôt priv�
 | MD-LIB, AGORA | [AGORA.md et AG-001](https://claude.ai/code/session_01MdbZ8KeGKcw2NPQcVnx89b) | Claude Pro Michel | MD-LIB | 22/09/2026 07:05 | Inconnu (archivée) |
 | MD-LIB | [Règle 62 de collaboration.md](https://claude.ai/code/session_01Sptc2gGGqXCuCEsvwzVn1b) | Claude Pro Michel | MD-LIB | 04/11/2026 06:39 | Inconnu (archivée) |
 | MD-LIB | [Hook verification](https://claude.ai/code/session_01Sptc2cKnZRp7HzwV7ey8a7) | Claude Pro Michel | MD-LIB | 30/10/2026 21:56 | Inconnu (archivée) |
-| Pilotage | PILOTAGE | Claude Pro Aldayaa | PILOTAGE-PORTFOLIO | 25/11/2026 16:15 | Inconnu |
-| Pilotage | PILOTAGE | Claude Pro Aldayaa | PILOTAGE-PORTFOLIO | 25/11/2026 15:43 | Inconnu (archivée) |
-| SMS-mail | SMS MULTI | Claude Pro Aldayaa | MD-LIB, sms-mail-multi | 10/12/2026 09:26 | Inconnu |
-| SMS-mail | SMS MULTI | Claude Pro Aldayaa | MD-LIB, sms-mail-multi, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2 | 01/11/2026 16:36 | Inconnu (passation faite, archivée) |
-| SMS-mail | SMS MULTI | Claude Pro Aldayaa | MD-LIB, sms-mail-multi | 01/11/2026 10:59 | Inconnu (archivée) |
-| SMS-mail | SMS MULTI | Claude Pro Aldayaa | MD-LIB, sms-mail-multi | 01/11/2026 09:00 | Inconnu (passation faite, archivée) |
-| SMS-mail | SMS MULTI | Claude Pro Aldayaa | MD-LIB, sms-mail-multi, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, PAPPERBOARD, FICHES_MEMO_ACTION_KOLB, PPTX-CREATOR | 31/10/2026 23:16 | Inconnu (passation faite, archivée) |
-| SMS-mail | SMS MULTI | Claude Pro Aldayaa | MD-LIB, sms-mail-multi, une sauvegarde privée | 30/10/2026 21:06 | Inconnu (archivée) |
-| SMS-mail | SMS SOLO/MULTI | Claude Pro Aldayaa | MD-LIB, SMS-mail, sms-mail-multi, deux sauvegardes privées | 10/10/2026 19:15 | Inconnu (passation faite, archivée) |
-| SMS-mail | SMS SOLO/MULTI | Claude Pro Aldayaa | SMS-mail, sms-mail-multi, MD-LIB, deux sauvegardes privées | 06/10/2026 20:56 | Inconnu (passation faite, archivée) |
-| SMS-mail | GÉNÉRATEUR SMS MAILS | Claude Pro Aldayaa | SMS-mail | 10/08/2026 12:08 | Inconnu (archivée) |
-| SMS-mail | SMS/MAILS MULTI | Claude Pro Aldayaa | sms-mail-multi, SMS-mail | 10/08/2026 12:06 | Inconnu (archivée) |
-| Ateliers | ALWAYSDATA ATELIERS | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 25/11/2026 18:24 | Inconnu (passation faite) |
-| Ateliers | ALWAYSDATA ATELIERS | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups | 21/11/2026 00:52 | Inconnu (passation faite, archivée) |
-| Ateliers | ALWAYSDATA ATELIERS | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups | 16/11/2026 19:42 | Inconnu (archivée) |
-| Ateliers | ALWAYSDATA ATELIERS | Claude Pro Aldayaa | ATELIERS_NEWGEN, ateliers-cd47_NextStep, MD-LIB, ateliers-backups | 04/11/2026 17:30 | Inconnu (archivée) |
-| Ateliers | NEWGEN/NEXTSTEP OPUS | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 29/10/2026 07:31 | Inconnu (passation faite, archivée) |
-| Ateliers | ALWAYSDATA ATELIERS | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups, GDINV2, SMS-mail, sms-mail-multi, PPTX-CREATOR, FICHES_MEMO_ACTION_KOLB | 07/10/2026 07:06 | Inconnu (passation faite, archivée) |
-| Ateliers | ALWAYSDATA ATELIERS | Claude Pro Aldayaa | ATELIERS_NEWGEN, MD-LIB, ateliers-cd47_NextStep, ateliers-backups, GDINV2, SMS-mail, sms-mail-multi, PPTX-CREATOR | 06/10/2026 20:01 | Inconnu (archivée) |
-| Ateliers | NEWGEN/NEXTSTEP V2 | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 22/09/2026 17:56 | Inconnu (archivée) |
-| Ateliers | LATENCE NEWGEN OPUS | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 20/09/2026 12:51 | Inconnu (archivée) |
-| Ateliers | LANTENCE NEXTSTEP OPUS | Claude Pro Aldayaa | ateliers-cd47_NextStep, MD-LIB, ATELIERS_NEWGEN | 20/09/2026 12:29 | Inconnu (archivée) |
-| Ateliers | NEXTSTEP/NEWGEN | Claude Pro Aldayaa | ateliers-cd47_NextStep, ATELIERS_NEWGEN | 19/09/2026 09:20 | Inconnu (archivée) |
-| Ateliers | NEWGEN Latence | Claude Pro Aldayaa | ATELIERS_NEWGEN | 17/09/2026 18:51 | Inconnu (archivée) |
-| Ateliers | NEXTSTEP Latence | Claude Pro Aldayaa | ateliers-cd47_NextStep | 17/09/2026 09:23 | Inconnu (archivée) |
-| Ateliers | ATELIERS NEWGEN | Claude Pro Aldayaa | ATELIERS_NEWGEN | 10/08/2026 12:06 | Inconnu (archivée) |
-| Ateliers | ATELIERS NEXT STEP | Claude Pro Aldayaa | ateliers-cd47_NextStep | 10/08/2026 12:05 | Inconnu (archivée) |
-| Ateliers | Next week debrief | Claude Pro Aldayaa | ateliers-cd47_NextStep | 06/06/2026 18:04 | Inconnu (archivée) |
-| Ateliers, AGORA | AG-003 response | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 16/11/2026 22:21 | Inconnu (archivée) |
-| Ateliers, AGORA | Session B AGORA AG-023 | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN | 06/10/2026 23:13 | Inconnu (archivée) |
-| Ateliers, AGORA | AG-019 session B | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 04/10/2026 18:23 | Inconnu (archivée) |
-| Ateliers, AGORA | Session B AGORA responses | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 03/10/2026 15:05 | Inconnu (archivée) |
-| Ateliers, AGORA | Session B AGORA AG-015 | Claude Pro Aldayaa | ATELIERS_NEWGEN, ateliers-cd47_NextStep, MD-LIB | 26/09/2026 21:01 | Inconnu (archivée) |
-| Ateliers, AGORA | AG-014 réponse session B | Claude Pro Aldayaa | ATELIERS_NEWGEN, ateliers-cd47_NextStep, MD-LIB | 25/09/2026 22:02 | Inconnu (archivée) |
-| Ateliers, AGORA | Session B AGORA | Claude Pro Aldayaa | ATELIERS_NEWGEN, MD-LIB | 24/09/2026 13:46 | Inconnu (archivée) |
-| Ateliers, AGORA | AGORA.md et réponse AG-004 | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN | 22/09/2026 23:54 | Inconnu (archivée) |
-| Reporting | Relecture AGORA CR CONUM | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, CRConum-V10 | 22/11/2026 10:47 | Inconnu |
-| Reporting | COOP OPUS | Claude Pro Aldayaa | MD-LIB, Analyze_COOP, GDINV2 | 29/10/2026 08:24 | Ouvert : suppression de branches à confirmer |
-| Reporting | ANALYZE_Budget | Claude Pro Aldayaa | MD-LIB, ANALYZE_Budget | 07/10/2026 22:23 | Inconnu |
-| Reporting | COOP ANZLYZER | Claude Pro Aldayaa | Analyze_COOP | 14/09/2026 15:20 | Inconnu (archivée) |
-| Reporting | MENTI ANALYZER | Claude Pro Aldayaa | MentiAnalyser | 02/09/2026 10:07 | Inconnu |
-| Reporting | Synthèse et mémoire des reportings | Claude Pro Aldayaa | PIX_LATEST, Analyze_COOP, MentiAnalyser | 01/09/2026 14:51 | Inconnu |
-| Reporting | PIX LATEST | Claude Pro Aldayaa | PIX_LATEST | 18/08/2026 11:36 | Inconnu |
-| Reporting | CDN library updates | Claude Pro Aldayaa | PIX_LATEST | 08/06/2026 18:26 | Inconnu (archivée) |
-| GDINV2 | GDINV2 | Claude Pro Aldayaa | MD-LIB, GDINV2, une sauvegarde privée | 22/11/2026 10:32 | Inconnu |
-| GDINV2 | GDIN V2 OPUS | Claude Pro Aldayaa | MD-LIB, GDINV2 | 13/10/2026 21:24 | Inconnu (archivée) |
-| GDINV2 | REPRISE GDIN V2 | Claude Pro Aldayaa | MD-LIB, GDINV2 | 20/09/2026 22:54 | Inconnu (archivée) |
-| GDIN | GDIN | Claude Pro Aldayaa | GDIN | 10/07/2026 01:00 | Inconnu (archivée) |
-| WoocLight | WOOCLIGHT | Claude Pro Aldayaa | MD-LIB, PAPPERBOARD, repondsici | 22/11/2026 20:00 | Inconnu |
-| WoocLight | WOOCLIGHT NVLLE CHARTE | Claude Pro Aldayaa | MD-LIB, PAPPERBOARD, PAPPERBOARD-CHATGPT, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, SMS-mail, sms-mail-multi, FICHES_MEMO_ACTION_KOLB, PPTX-CREATOR | 30/10/2026 21:08 | Inconnu (archivée) |
-| WoocLight | WOOCLI | Claude Pro Aldayaa | MD-LIB, PAPPERBOARD | 15/10/2026 00:53 | Inconnu (archivée) |
-| WoocLight | PAPERBOARD | Claude Pro Aldayaa | MD-LIB, PAPPERBOARD | 14/10/2026 20:02 | Inconnu (archivée) |
-| SpeedDial | SPEED DIAL | Claude Pro Aldayaa | SpeedDial | 24/11/2026 16:24 | Inconnu |
-| Fiches et supports | MEMOS/ACTIONS GENERATOR | Claude Pro Aldayaa | FICHES-GENERATOR, REP_PEDA | 29/10/2026 07:34 | Inconnu |
-| Fiches et supports | KOLB | Claude Pro Aldayaa | MD-LIB, FICHES_MEMO_ACTION_KOLB | 07/10/2026 21:01 | Inconnu |
-| Fiches et supports | RÉPERTOIRE SUPP PÉDAGOGIQUE | Claude Pro Aldayaa | REP_PEDA | 18/08/2026 11:38 | Inconnu |
-| PPTX | PPTX-CREATOR | Claude Pro Aldayaa | PPTX-CREATOR, un dépôt absent de la liste GitHub | 13/09/2026 15:10 | Inconnu |
-| PPTX | Mode main libre dans Code | Claude Pro Aldayaa | PPTX-CREATOR | 13/08/2026 18:54 | Inconnu (archivée) |
-| PPTX | PPTX-GENERATOR | Claude Pro Aldayaa | PPTX-CREATOR, un dépôt absent de la liste GitHub | 07/08/2026 02:04 | Inconnu (archivée) |
-| HOAX | HOAX | Claude Pro Aldayaa | HOAX | 27/08/2026 11:16 | Inconnu |
-| MOMENTO | MOMENTO | Claude Pro Aldayaa | MD-LIB, MOMENTO | 11/10/2026 19:56 | Inconnu |
-| Sandbox | PROJET SANDBOX | Claude Pro Aldayaa | Sandbox, SMS-mail | 21/07/2026 11:39 | Inconnu (archivée) |
-| MD-LIB | Accès logo CD47 | Claude Pro Aldayaa | MD-LIB | 19/11/2026 08:45 | Inconnu (archivée) |
-| MD-LIB | Hook verification | Claude Pro Aldayaa | MD-LIB | 30/10/2026 21:47 | Inconnu (archivée) |
-| MD-LIB | Injecter markdown dans md lib | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 02/09/2026 13:19 | Inconnu (archivée) |
-| MD-LIB | Git workflow improvements | Claude Pro Aldayaa | SMS-mail, REP_PEDA | 21/06/2026 21:13 | Inconnu (archivée) |
+| Pilotage | [PILOTAGE](https://claude.ai/code/session_0199YP2Ho6Af1z23fHn625X4) | Claude Pro Aldayaa | PILOTAGE-PORTFOLIO | 25/11/2026 16:15 | Inconnu |
+| Pilotage | [PILOTAGE](https://claude.ai/code/session_0199YP2LNtxxzQ9GQarRJv5k) | Claude Pro Aldayaa | PILOTAGE-PORTFOLIO | 25/11/2026 15:43 | Inconnu (archivée) |
+| SMS-mail | [SMS MULTI](https://claude.ai/code/session_0199YP2L4Vvad7ncy3handb3) | Claude Pro Aldayaa | MD-LIB, sms-mail-multi | 10/12/2026 09:26 | Inconnu |
+| SMS-mail | [SMS MULTI](https://claude.ai/code/session_0199YP2JRpmYW2aRkLeSQUgE) | Claude Pro Aldayaa | MD-LIB, sms-mail-multi, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2 | 01/11/2026 16:36 | Inconnu (passation faite, archivée) |
+| SMS-mail | [SMS MULTI](https://claude.ai/code/session_0199YP2HydBDVvaQ6i65GFhW) | Claude Pro Aldayaa | MD-LIB, sms-mail-multi | 01/11/2026 10:59 | Inconnu (archivée) |
+| SMS-mail | [SMS MULTI](https://claude.ai/code/session_0199YP2GvuvuHvwFd7S4JPp7) | Claude Pro Aldayaa | MD-LIB, sms-mail-multi | 01/11/2026 09:00 | Inconnu (passation faite, archivée) |
+| SMS-mail | [SMS MULTI](https://claude.ai/code/session_0199YP2JxZxLq8VDA1JGNs3V) | Claude Pro Aldayaa | MD-LIB, sms-mail-multi, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, PAPPERBOARD, FICHES_MEMO_ACTION_KOLB, PPTX-CREATOR | 31/10/2026 23:16 | Inconnu (passation faite, archivée) |
+| SMS-mail | [SMS MULTI](https://claude.ai/code/session_0199YP2KEKFMirrcnwUVWnMw) | Claude Pro Aldayaa | MD-LIB, sms-mail-multi, une sauvegarde privée | 30/10/2026 21:06 | Inconnu (archivée) |
+| SMS-mail | [SMS SOLO/MULTI](https://claude.ai/code/session_016XQ2a95igEGRow7wGjzXoR) | Claude Pro Aldayaa | MD-LIB, SMS-mail, sms-mail-multi, deux sauvegardes privées | 10/10/2026 19:15 | Inconnu (passation faite, archivée) |
+| SMS-mail | [SMS SOLO/MULTI](https://claude.ai/code/session_016jzmUQpxyGSF36zPCf3RUp) | Claude Pro Aldayaa | SMS-mail, sms-mail-multi, MD-LIB, deux sauvegardes privées | 06/10/2026 20:56 | Inconnu (passation faite, archivée) |
+| SMS-mail | [GÉNÉRATEUR SMS MAILS](https://claude.ai/code/session_01QbkpSviLmPKVarMEbzKYP4) | Claude Pro Aldayaa | SMS-mail | 10/08/2026 12:08 | Inconnu (archivée) |
+| SMS-mail | [SMS/MAILS MULTI](https://claude.ai/code/session_013cigMHusxb2hMYBNWR1qrT) | Claude Pro Aldayaa | sms-mail-multi, SMS-mail | 10/08/2026 12:06 | Inconnu (archivée) |
+| Ateliers | [ALWAYSDATA ATELIERS](https://claude.ai/code/session_0199YP2GY4VrjdUvkNmRUnkn) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 25/11/2026 18:24 | Inconnu (passation faite) |
+| Ateliers | [ALWAYSDATA ATELIERS](https://claude.ai/code/session_0199YP2KCrwA4NxRpYZwWPq1) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups | 21/11/2026 00:52 | Inconnu (passation faite, archivée) |
+| Ateliers | [ALWAYSDATA ATELIERS](https://claude.ai/code/session_0199YP2KeDfa73692ws7pLmg) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups | 16/11/2026 19:42 | Inconnu (archivée) |
+| Ateliers | [ALWAYSDATA ATELIERS](https://claude.ai/code/session_0199YP2JNfX4f4wfPiumdua5) | Claude Pro Aldayaa | ATELIERS_NEWGEN, ateliers-cd47_NextStep, MD-LIB, ateliers-backups | 04/11/2026 17:30 | Inconnu (archivée) |
+| Ateliers | [NEWGEN/NEXTSTEP OPUS](https://claude.ai/code/session_01GzrtQVEEB98vP8z1hndjPq) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 29/10/2026 07:31 | Inconnu (passation faite, archivée) |
+| Ateliers | [ALWAYSDATA ATELIERS](https://claude.ai/code/session_01Usjh5kRjAVHYTxRAa8gmzz) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups, GDINV2, SMS-mail, sms-mail-multi, PPTX-CREATOR, FICHES_MEMO_ACTION_KOLB | 07/10/2026 07:06 | Inconnu (passation faite, archivée) |
+| Ateliers | [ALWAYSDATA ATELIERS](https://claude.ai/code/session_01JPuVny84pwQzQqGXoswqfq) | Claude Pro Aldayaa | ATELIERS_NEWGEN, MD-LIB, ateliers-cd47_NextStep, ateliers-backups, GDINV2, SMS-mail, sms-mail-multi, PPTX-CREATOR | 06/10/2026 20:01 | Inconnu (archivée) |
+| Ateliers | [NEWGEN/NEXTSTEP V2](https://claude.ai/code/session_01Hf2nfjqSom7L4cmhcaGnTT) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 22/09/2026 17:56 | Inconnu (archivée) |
+| Ateliers | [LATENCE NEWGEN OPUS](https://claude.ai/code/session_01STpY3zCWZbQwy3P1vdskLF) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 20/09/2026 12:51 | Inconnu (archivée) |
+| Ateliers | [LANTENCE NEXTSTEP OPUS](https://claude.ai/code/session_01Jb328H2HaeQTBTrYr7UQFS) | Claude Pro Aldayaa | ateliers-cd47_NextStep, MD-LIB, ATELIERS_NEWGEN | 20/09/2026 12:29 | Inconnu (archivée) |
+| Ateliers | [NEXTSTEP/NEWGEN](https://claude.ai/code/session_01UiaSim7R1yUtA1xHeiCaHF) | Claude Pro Aldayaa | ateliers-cd47_NextStep, ATELIERS_NEWGEN | 19/09/2026 09:20 | Inconnu (archivée) |
+| Ateliers | [NEWGEN Latence](https://claude.ai/code/session_01MmexvAeAKm7F1De6wqzWNt) | Claude Pro Aldayaa | ATELIERS_NEWGEN | 17/09/2026 18:51 | Inconnu (archivée) |
+| Ateliers | [NEXTSTEP Latence](https://claude.ai/code/session_01RJ2TiNvpXrkz5EzSExy9yf) | Claude Pro Aldayaa | ateliers-cd47_NextStep | 17/09/2026 09:23 | Inconnu (archivée) |
+| Ateliers | [ATELIERS NEWGEN](https://claude.ai/code/session_01NJkULmk9NjevEsjZjf8Qk1) | Claude Pro Aldayaa | ATELIERS_NEWGEN | 10/08/2026 12:06 | Inconnu (archivée) |
+| Ateliers | [ATELIERS NEXT STEP](https://claude.ai/code/session_01FjbyRKutVnF9cqW49a64W4) | Claude Pro Aldayaa | ateliers-cd47_NextStep | 10/08/2026 12:05 | Inconnu (archivée) |
+| Ateliers | [Next week debrief](https://claude.ai/code/session_012h3qfgJhcj3EsCYHxSxqhx) | Claude Pro Aldayaa | ateliers-cd47_NextStep | 06/06/2026 18:04 | Inconnu (archivée) |
+| Ateliers, AGORA | [AG-003 response](https://claude.ai/code/session_0199YP2Hqu5g2BFZumdbJt9D) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 16/11/2026 22:21 | Inconnu (archivée) |
+| Ateliers, AGORA | [Session B AGORA AG-023](https://claude.ai/code/session_01RijrERSyE4eZTLgdsXuwP6) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN | 06/10/2026 23:13 | Inconnu (archivée) |
+| Ateliers, AGORA | [AG-019 session B](https://claude.ai/code/session_01FHxuN4L9TrELCdmSbuvE7r) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 04/10/2026 18:23 | Inconnu (archivée) |
+| Ateliers, AGORA | [Session B AGORA responses](https://claude.ai/code/session_01AK6y5xcSh6GBKjwJcD3aS4) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 03/10/2026 15:05 | Inconnu (archivée) |
+| Ateliers, AGORA | [Session B AGORA AG-015](https://claude.ai/code/session_01XxjdPrHApuvtEmS3YFqUqB) | Claude Pro Aldayaa | ATELIERS_NEWGEN, ateliers-cd47_NextStep, MD-LIB | 26/09/2026 21:01 | Inconnu (archivée) |
+| Ateliers, AGORA | [AG-014 réponse session B](https://claude.ai/code/session_01JR9SbPYYbGU42WufpVSuk2) | Claude Pro Aldayaa | ATELIERS_NEWGEN, ateliers-cd47_NextStep, MD-LIB | 25/09/2026 22:02 | Inconnu (archivée) |
+| Ateliers, AGORA | [Session B AGORA](https://claude.ai/code/session_012B9XdoETSjMmYMGPra7DMc) | Claude Pro Aldayaa | ATELIERS_NEWGEN, MD-LIB | 24/09/2026 13:46 | Inconnu (archivée) |
+| Ateliers, AGORA | [AGORA.md et réponse AG-004](https://claude.ai/code/session_01DLmVWxNismoJQNXZeHyicX) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN | 22/09/2026 23:54 | Inconnu (archivée) |
+| Reporting | [Relecture AGORA CR CONUM](https://claude.ai/code/session_0199YP2Gh5Ufmo52wmQCPXQc) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, CRConum-V10 | 22/11/2026 10:47 | Inconnu |
+| Reporting | [COOP OPUS](https://claude.ai/code/session_01DfHimRFw8HHjQz3rq88oMH) | Claude Pro Aldayaa | MD-LIB, Analyze_COOP, GDINV2 | 29/10/2026 08:24 | Ouvert : suppression de branches à confirmer |
+| Reporting | [ANALYZE_Budget](https://claude.ai/code/session_01MRFTzWGUBrd49FYzk2KweZ) | Claude Pro Aldayaa | MD-LIB, ANALYZE_Budget | 07/10/2026 22:23 | Inconnu |
+| Reporting | [COOP ANZLYZER](https://claude.ai/code/session_01BHAhPLMvTvxoPjDFQnosj8) | Claude Pro Aldayaa | Analyze_COOP | 14/09/2026 15:20 | Inconnu (archivée) |
+| Reporting | [MENTI ANALYZER](https://claude.ai/code/session_01TtHrBbzh4scWz8sxVusXNZ) | Claude Pro Aldayaa | MentiAnalyser | 02/09/2026 10:07 | Inconnu |
+| Reporting | [Synthèse et mémoire des reportings](https://claude.ai/code/session_018kzqKtbdp1YvVfGFSngghE) | Claude Pro Aldayaa | PIX_LATEST, Analyze_COOP, MentiAnalyser | 01/09/2026 14:51 | Inconnu |
+| Reporting | [PIX LATEST](https://claude.ai/code/session_01QZvD5Qx7k21rcssvgHdyz6) | Claude Pro Aldayaa | PIX_LATEST | 18/08/2026 11:36 | Inconnu |
+| Reporting | [CDN library updates](https://claude.ai/code/session_01D1HYTTtR1SjB2axSr17CUX) | Claude Pro Aldayaa | PIX_LATEST | 08/06/2026 18:26 | Inconnu (archivée) |
+| GDINV2 | [GDINV2](https://claude.ai/code/session_0199YP2GAagS44sxhTa8TBGo) | Claude Pro Aldayaa | MD-LIB, GDINV2, une sauvegarde privée | 22/11/2026 10:32 | Inconnu |
+| GDINV2 | [GDIN V2 OPUS](https://claude.ai/code/session_01V394XEkGachqX6e3qKcMND) | Claude Pro Aldayaa | MD-LIB, GDINV2 | 13/10/2026 21:24 | Inconnu (archivée) |
+| GDINV2 | [REPRISE GDIN V2](https://claude.ai/code/session_0193C8fGMDugLpT6fNjzK8QN) | Claude Pro Aldayaa | MD-LIB, GDINV2 | 20/09/2026 22:54 | Inconnu (archivée) |
+| GDIN | [GDIN](https://claude.ai/code/session_01VEth2vRSVbw6Ppw6jbf8RM) | Claude Pro Aldayaa | GDIN | 10/07/2026 01:00 | Inconnu (archivée) |
+| WoocLight | [WOOCLIGHT](https://claude.ai/code/session_0199YP2HJ5uhoQwh8W39RXPN) | Claude Pro Aldayaa | MD-LIB, PAPPERBOARD, repondsici | 22/11/2026 20:00 | Inconnu |
+| WoocLight | [WOOCLIGHT NVLLE CHARTE](https://claude.ai/code/session_01CR2Gqy2xGyhaqLXUNHPJu9) | Claude Pro Aldayaa | MD-LIB, PAPPERBOARD, PAPPERBOARD-CHATGPT, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, SMS-mail, sms-mail-multi, FICHES_MEMO_ACTION_KOLB, PPTX-CREATOR | 30/10/2026 21:08 | Inconnu (archivée) |
+| WoocLight | [WOOCLI](https://claude.ai/code/session_01R2JvxcBrZpmBsm5t62yoVn) | Claude Pro Aldayaa | MD-LIB, PAPPERBOARD | 15/10/2026 00:53 | Inconnu (archivée) |
+| WoocLight | [PAPERBOARD](https://claude.ai/code/session_01WvEumvP8ZUWYUdgxvvFHfT) | Claude Pro Aldayaa | MD-LIB, PAPPERBOARD | 14/10/2026 20:02 | Inconnu (archivée) |
+| SpeedDial | [SPEED DIAL](https://claude.ai/code/session_019VUinzWksTMK1H7jDMrwbK) | Claude Pro Aldayaa | SpeedDial | 24/11/2026 16:24 | Inconnu |
+| Fiches et supports | [MEMOS/ACTIONS GENERATOR](https://claude.ai/code/session_018Hz4FT7bexR3BgE3UnDdMz) | Claude Pro Aldayaa | FICHES-GENERATOR, REP_PEDA | 29/10/2026 07:34 | Inconnu |
+| Fiches et supports | [KOLB](https://claude.ai/code/session_016tsPffodnCnZE7WijMagyx) | Claude Pro Aldayaa | MD-LIB, FICHES_MEMO_ACTION_KOLB | 07/10/2026 21:01 | Inconnu |
+| Fiches et supports | [RÉPERTOIRE SUPP PÉDAGOGIQUE](https://claude.ai/code/session_01GGjUeQAdhFHN5BAn7y22FV) | Claude Pro Aldayaa | REP_PEDA | 18/08/2026 11:38 | Inconnu |
+| PPTX | [PPTX-CREATOR](https://claude.ai/code/session_01SXEuiUATtSy7kK53xknBG2) | Claude Pro Aldayaa | PPTX-CREATOR, un dépôt absent de la liste GitHub | 13/09/2026 15:10 | Inconnu |
+| PPTX | [Mode main libre dans Code](https://claude.ai/code/session_01JZ6c5vSejkHBj8aZZc5qqe) | Claude Pro Aldayaa | PPTX-CREATOR | 13/08/2026 18:54 | Inconnu (archivée) |
+| PPTX | [PPTX-GENERATOR](https://claude.ai/code/session_0139eWef8AvsmrNWwGgD6EJy) | Claude Pro Aldayaa | PPTX-CREATOR, un dépôt absent de la liste GitHub | 07/08/2026 02:04 | Inconnu (archivée) |
+| HOAX | [HOAX](https://claude.ai/code/session_01RCrJp2PRzWeQTBD6JVgPub) | Claude Pro Aldayaa | HOAX | 27/08/2026 11:16 | Inconnu |
+| MOMENTO | [MOMENTO](https://claude.ai/code/session_01CkrT2h1LjKHFMsxj7QkPdB) | Claude Pro Aldayaa | MD-LIB, MOMENTO | 11/10/2026 19:56 | Inconnu |
+| Sandbox | [PROJET SANDBOX](https://claude.ai/code/session_01Uf9fxJvrghoqJi47Wstc51) | Claude Pro Aldayaa | Sandbox, SMS-mail | 21/07/2026 11:39 | Inconnu (archivée) |
+| MD-LIB | [Accès logo CD47](https://claude.ai/code/session_0199YP2Hhv7o9EBbMXLo2Ais) | Claude Pro Aldayaa | MD-LIB | 19/11/2026 08:45 | Inconnu (archivée) |
+| MD-LIB | [Hook verification](https://claude.ai/code/session_0199YP2GyZB3xTkch11nwDx3) | Claude Pro Aldayaa | MD-LIB | 30/10/2026 21:47 | Inconnu (archivée) |
+| MD-LIB | [Injecter markdown dans md lib](https://claude.ai/code/session_01Fvnk2hTrXS8Z6pGr4evWJi) | Claude Pro Aldayaa | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 02/09/2026 13:19 | Inconnu (archivée) |
+| MD-LIB | [Git workflow improvements](https://claude.ai/code/session_01MwmarbGRSSrTWkVQi44m1A) | Claude Pro Aldayaa | SMS-mail, REP_PEDA | 21/06/2026 21:13 | Inconnu (archivée) |
 | Pilotage | PILOTAGE | Codex Plus Michel | PILOTAGE-PORTFOLIO | 02/12/2026 19:59 | Inconnu |
 | SMS-mail | SMS MULTI | Codex Plus Michel | sms-mail-multi | 23/12/2026 12:08 | Inconnu |
 | Ateliers | ATELIERS ALWAYSDATA | Codex Plus Michel | ATELIERS_NEWGEN | 20/12/2026 09:07 | Inconnu |
