@@ -1,10 +1,11 @@
 # Répertoire des sessions
 
-Mis à jour le 28/12/2026. Comptes listés : Claude Pro Michel,
+Mis à jour le 29/12/2026. Comptes listés : Claude Pro Michel,
 Claude Pro Aldayaa, Codex Plus Michel et Codex Plus Aldayaa.
 
 Pour retrouver une session : chercher le sujet, puis le titre et la date dans
-Claude Code ou Codex. États : ouvert, terminé, à reprendre, inconnu. Heures de Paris.
+Claude Code ou Codex. Un titre en lien ouvre la session, si l'on est connecté au
+compte indiqué. États : ouvert, terminé, à reprendre, inconnu. Heures de Paris.
 Pour Codex Plus Michel : sessions visibles dans les récents et la recherche
 au 28/12/2026 ; les sessions archivées ne sont pas vérifiées. La dernière activité
 correspond au dernier horodatage visible, et seuls les dépôts principaux
@@ -16,70 +17,70 @@ Dépôt public : ni donnée d'usager, ni secret, ni nouveau nom de dépôt priv�
 
 | Sujet | Session (titre) | Compte | Dépôts concernés | Dernière activité | État |
 |---|---|---|---|---|---|
-| Pilotage | PILOTAGE NE PAS ARCHIVÉ | Claude Pro Michel | PILOTAGE-PORTFOLIO, MD-LIB | 28/12/2026 10:20 | Inconnu |
-| SMS-mail | SMS MULTI | Claude Pro Michel | sms-mail-multi, MD-LIB, SMS-mail | 28/12/2026 10:12 | À reprendre : perte de modifications du 28/12 |
-| SMS-mail | Écran blanc de sms-mail-multi | Claude Pro Michel | MD-LIB, SpeedDial | 26/12/2026 21:08 | Terminé (validé) |
-| SMS-mail | SMS MULTI | Claude Pro Michel | MD-LIB, sms-mail-multi, sms-mail-multi-neuf, sms-mail-neuf, SMS-mail, une sauvegarde privée | 10/12/2026 | Inconnu (passation faite) |
-| Ateliers | ATELIERS ALWAYSDATA | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 26/12/2026 22:11 | Inconnu |
-| Ateliers | ATELIERS ALWAYSDATA | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, PILOTAGE-PORTFOLIO, PAPPERBOARD, ateliers-backups | 26/12/2026 21:41 | Inconnu |
-| Ateliers | ATELIERS ALWAYSDATA | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups, PAPPERBOARD | 19/12/2026 13:16 | Inconnu |
-| Ateliers | ATELIERS ALWAYSDATA | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 19/12/2026 13:15 | Inconnu |
-| Ateliers | ATELIERS ALWAYSDATA | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups | 06/12/2026 | Inconnu (passation faite) |
-| Ateliers et reporting | BRAINSTORMING ATELIERS VS REPORTING | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN | 04/12/2026 | Inconnu |
-| Reporting | REPORTING ATTEE | Claude Pro Michel | MD-LIB, suivi-accompagnements, escale-cap47 | 14/12/2026 | Ouvert : décision en attente sur un dépôt à supprimer |
-| GDINV2 | GDINV2 | Claude Pro Michel | MD-LIB, GDINV2, une sauvegarde privée | 26/12/2026 17:51 | Ouvert : CI à confirmer |
-| WoocLight | WOOCLIGHT | Claude Pro Michel | ateliers-cd47_NextStep, PAPPERBOARD, MD-LIB, repondsici | 20/12/2026 | Inconnu |
-| SpeedDial | SpeedDial and MD-LIB connection | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, SpeedDial | 12/12/2026 | Inconnu |
-| Brainstorming, AGORA | Nouvel espace de brainstorming ou Agora | Claude Pro Michel | MD-LIB | 05/12/2026 | Inconnu |
-| Pilotage | PILOTAGE | Claude Pro Michel | MD-LIB, PILOTAGE-PORTFOLIO, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 28/11/2026 21:20 | Inconnu (archivée) |
-| Pilotage | Interface UI redesign proposals | Claude Pro Michel | MD-LIB, PILOTAGE-PORTFOLIO | 26/11/2026 16:39 | Inconnu (archivée) |
-| SMS-mail | SMS MULTI | Claude Pro Michel | sms-mail-multi, MD-LIB | 27/11/2026 23:23 | Inconnu (archivée) |
-| SMS-mail | SMS MULTI | Claude Pro Michel | MD-LIB, sms-mail-multi | 27/11/2026 16:02 | Terminé (validé, archivée) |
-| SMS-mail | SMS MULTI | Claude Pro Michel | MD-LIB, sms-mail-multi | 16/11/2026 19:48 | Inconnu (archivée) |
-| SMS-mail | Pull | Claude Pro Michel | sms-mail-multi | 30/10/2026 21:54 | Inconnu (archivée) |
-| SMS-mail | SMS SOLO/MULTI OPUS | Claude Pro Michel | MD-LIB, sms-mail-multi, une sauvegarde privée | 29/10/2026 10:41 | Terminé (validé, archivée) |
-| SMS-mail | SMS SOLO/MULTI OPUS | Claude Pro Michel | sms-mail-multi, SMS-mail, MD-LIB, deux sauvegardes privées | 23/10/2026 07:56 | Inconnu (archivée) |
-| SMS-mail, AGORA | AGORA.md AG-001 session B | Claude Pro Michel | sms-mail-multi, SMS-mail, MD-LIB, deux sauvegardes privées | 27/09/2026 10:02 | Inconnu (archivée) |
-| Ateliers | ATELIERS ALWAYSDATA | Claude Pro Michel | ateliers-cd47_NextStep, ATELIERS_NEWGEN, MD-LIB, ateliers-backups | 25/11/2026 09:58 | Inconnu (archivée) |
-| Ateliers | ATELIERS ALWAYSDATA | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, sms-mail-multi, PAPPERBOARD, FICHES_MEMO_ACTION_KOLB, PPTX-CREATOR | 04/11/2026 22:07 | Inconnu (passation faite, archivée) |
-| Ateliers | ALWAYSDATA ATELIERS | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, sms-mail-multi, PAPPERBOARD, FICHES_MEMO_ACTION_KOLB, PPTX-CREATOR | 04/11/2026 06:47 | Inconnu (archivée) |
-| Ateliers | ALWAYSDATA ATELIERS | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups | 29/10/2026 09:13 | Inconnu (archivée) |
-| Ateliers | ALWAYSDATA ATELIERS | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, sms-mail-multi, PAPPERBOARD, FICHES_MEMO_ACTION_KOLB, PPTX-CREATOR | 28/10/2026 07:24 | Inconnu (archivée) |
-| Ateliers | ALWAYSDATA ATELIERS | Claude Pro Michel | ATELIERS_NEWGEN, ateliers-cd47_NextStep, MD-LIB, ateliers-backups, GDINV2, PAPPERBOARD | 26/10/2026 21:56 | Inconnu (archivée) |
-| Ateliers | Mail reçu | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups | 22/10/2026 09:45 | Inconnu (archivée) |
-| Ateliers | Pull request | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 21/10/2026 20:55 | Inconnu (archivée) |
-| Ateliers | ALWAYSDATA ATELIERS | Claude Pro Michel | MD-LIB, ateliers-cd47_NextStep, ATELIERS_NEWGEN, GDINV2, SMS-mail, sms-mail-multi, ateliers-backups | 02/10/2026 07:27 | Inconnu (archivée) |
-| Ateliers | NEXSTSTEP/NEWGEN V2 OPUS | Claude Pro Michel | ateliers-cd47_NextStep, ATELIERS_NEWGEN, MD-LIB | 23/09/2026 22:36 | Inconnu (archivée) |
-| Ateliers, AGORA | Session B AGORA | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN | 23/09/2026 23:20 | Inconnu (archivée) |
-| Ateliers, AGORA | AGORA.md ATELIERS_NEWGEN session B | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 22/09/2026 22:53 | Inconnu (archivée) |
-| Ateliers, AGORA | Réponse AG-006 session B | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 22/09/2026 22:53 | Inconnu (archivée) |
-| Ateliers, AGORA | AGORA.md ATELIERS_NEWGEN AG-006 | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 22/09/2026 22:52 | Inconnu (archivée) |
-| Ateliers, AGORA | Synthèse AGORA.md session B | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 22/09/2026 20:51 | Inconnu (archivée) |
-| Ateliers, AGORA | AGORA.md ATELIERS_NEWGEN session B | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 22/09/2026 19:32 | Inconnu (archivée) |
-| Ateliers, AGORA | TEST AGORA | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN | 21/09/2026 21:57 | Inconnu (archivée) |
-| Reporting | MENTI ANALYSER | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, MentiAnalyser | 25/11/2026 14:40 | Inconnu |
-| Reporting | CR CONUM | Claude Pro Michel | MD-LIB, CRConum-V10 | 13/11/2026 20:49 | Inconnu (archivée) |
-| Reporting, AGORA | MentiAnalyser AG-001 vérification | Claude Pro Michel | MentiAnalyser | 02/11/2026 17:42 | Inconnu (archivée) |
-| GDINV2 | GDINV2 | Claude Pro Michel | ATELIERS_NEWGEN, ateliers-cd47_NextStep, MD-LIB, ateliers-backups, GDINV2, une sauvegarde privée | 29/10/2026 12:51 | Inconnu (archivée) |
-| GDINV2 | Fichier XLSX test | Claude Pro Michel | MD-LIB, GDINV2, ATELIERS_NEWGEN, PAPPERBOARD, ateliers-cd47_NextStep | 20/10/2026 09:08 | Inconnu (archivée) |
-| GDINV2, AGORA | GDIN V2 AGORA | Claude Pro Michel | GDINV2 | 21/09/2026 23:52 | Inconnu (archivée) |
-| WoocLight | WOOCLIGHT | Claude Pro Michel | PAPPERBOARD, MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, SMS-mail, sms-mail-multi, FICHES_MEMO_ACTION_KOLB | 18/10/2026 19:20 | Inconnu (archivée) |
-| WoocLight, AGORA | AGORA.md AG-003 session B | Claude Pro Michel | MD-LIB, PAPPERBOARD | 17/10/2026 22:54 | Inconnu (archivée) |
-| WoocLight, AGORA | Session B AGORA | Claude Pro Michel | PAPPERBOARD, MD-LIB | 17/10/2026 20:58 | Inconnu (archivée) |
-| SpeedDial | Je reprends | Claude Pro Michel | MD-LIB, SpeedDial | 24/11/2026 23:40 | Inconnu (archivée) |
-| SpeedDial | SPEEDDIAL | Claude Pro Michel | MD-LIB, SpeedDial | 24/11/2026 23:36 | Inconnu (archivée) |
-| Fiches et supports | FICHES_MEMO_ACTION_KOLB | Claude Pro Michel | MD-LIB, FICHES_MEMO_ACTION_KOLB, FICHES-GENERATOR | 30/09/2026 16:17 | Inconnu (archivée) |
-| Fiches et supports | FICHES_MEMO_ACTION_KOLB repository | Claude Pro Michel | MD-LIB, FICHES_MEMO_ACTION_KOLB | 29/09/2026 20:19 | Inconnu (archivée) |
-| PPTX | PPTX CREATOR OPUS | Claude Pro Michel | MD-LIB, PPTX-CREATOR | 26/11/2026 18:08 | À reprendre : test navigateur à faire |
-| PPTX | PPTX CREATOR | Claude Pro Michel | PPTX-CREATOR, MD-LIB | 28/09/2026 16:02 | Inconnu (archivée) |
-| Passations | Bridge de passation V1 | Claude Pro Michel | MD-LIB | 23/11/2026 20:53 | Inconnu (archivée) |
-| MD-LIB, AGORA | AGORA | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, sms-mail-multi, PAPPERBOARD, SpeedDial, MentiAnalyser | 29/11/2026 18:49 | Inconnu |
-| MD-LIB, AGORA | AGORA GENESIS | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, GDINV2, ateliers-cd47_NextStep, SMS-mail, sms-mail-multi, PAPPERBOARD, FICHES_MEMO_ACTION_KOLB, PPTX-CREATOR | 29/11/2026 18:06 | Inconnu |
-| MD-LIB, AGORA | AGORA.md et AG-002 | Claude Pro Michel | MD-LIB | 17/10/2026 21:40 | Inconnu (archivée) |
-| MD-LIB, AGORA | Améliorations Agora | Claude Pro Michel | MD-LIB | 22/09/2026 07:17 | Inconnu (archivée) |
-| MD-LIB, AGORA | AGORA.md et AG-001 | Claude Pro Michel | MD-LIB | 22/09/2026 07:05 | Inconnu (archivée) |
-| MD-LIB | Règle 62 de collaboration.md | Claude Pro Michel | MD-LIB | 04/11/2026 06:39 | Inconnu (archivée) |
-| MD-LIB | Hook verification | Claude Pro Michel | MD-LIB | 30/10/2026 21:56 | Inconnu (archivée) |
+| Pilotage | [PILOTAGE NE PAS ARCHIVÉ](https://claude.ai/code/session_01Sptc2doYSVCTPNxoJcp4kg) | Claude Pro Michel | PILOTAGE-PORTFOLIO, MD-LIB | 28/12/2026 10:20 | Inconnu |
+| SMS-mail | [SMS MULTI](https://claude.ai/code/session_01Sptc2fvCanYLRxm81cEvso) | Claude Pro Michel | sms-mail-multi, MD-LIB, SMS-mail | 28/12/2026 10:12 | À reprendre : perte de modifications du 28/12 |
+| SMS-mail | [Écran blanc de sms-mail-multi](https://claude.ai/code/session_01Sptc2fEfKhNbvNpUsxXTxJ) | Claude Pro Michel | MD-LIB, SpeedDial | 26/12/2026 21:08 | Terminé (validé) |
+| SMS-mail | [SMS MULTI](https://claude.ai/code/session_01Sptc2e4PujGTeV1XXn5QiV) | Claude Pro Michel | MD-LIB, sms-mail-multi, sms-mail-multi-neuf, sms-mail-neuf, SMS-mail, une sauvegarde privée | 10/12/2026 | Inconnu (passation faite) |
+| Ateliers | [ATELIERS ALWAYSDATA](https://claude.ai/code/session_01Sptc2cd4sGpuG8CQMLqip2) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 26/12/2026 22:11 | Inconnu |
+| Ateliers | [ATELIERS ALWAYSDATA](https://claude.ai/code/session_01Sptc2geFApqG2FyuJHo3Ba) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, PILOTAGE-PORTFOLIO, PAPPERBOARD, ateliers-backups | 26/12/2026 21:41 | Inconnu |
+| Ateliers | [ATELIERS ALWAYSDATA](https://claude.ai/code/session_01Sptc2frT7hEMK1KtrpUeNN) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups, PAPPERBOARD | 19/12/2026 13:16 | Inconnu |
+| Ateliers | [ATELIERS ALWAYSDATA](https://claude.ai/code/session_01Sptc2cEbmDnqFdKZtzQdF4) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 19/12/2026 13:15 | Inconnu |
+| Ateliers | [ATELIERS ALWAYSDATA](https://claude.ai/code/session_01Sptc2dHWfgZd2Sx6tiJKAW) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups | 06/12/2026 | Inconnu (passation faite) |
+| Ateliers et reporting | [BRAINSTORMING ATELIERS VS REPORTING](https://claude.ai/code/session_01Sptc2d9wzzTAcud66KWTNC) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN | 04/12/2026 | Inconnu |
+| Reporting | [REPORTING ATTEE](https://claude.ai/code/session_01Sptc2dvPChMLhkyo8cqV41) | Claude Pro Michel | MD-LIB, suivi-accompagnements, escale-cap47 | 14/12/2026 | Ouvert : décision en attente sur un dépôt à supprimer |
+| GDINV2 | [GDINV2](https://claude.ai/code/session_01Sptc2dNZXVDQr5LCC1Xpeu) | Claude Pro Michel | MD-LIB, GDINV2, une sauvegarde privée | 26/12/2026 17:51 | Ouvert : CI à confirmer |
+| WoocLight | [WOOCLIGHT](https://claude.ai/code/session_01Sptc2fre2f9c8Eb9FayLe3) | Claude Pro Michel | ateliers-cd47_NextStep, PAPPERBOARD, MD-LIB, repondsici | 20/12/2026 | Inconnu |
+| SpeedDial | [SpeedDial and MD-LIB connection](https://claude.ai/code/session_01Sptc2fgcmQwaTz5qitpJjw) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, SpeedDial | 12/12/2026 | Inconnu |
+| Brainstorming, AGORA | [Nouvel espace de brainstorming ou Agora](https://claude.ai/code/session_01Sptc2ggnEKSELZ9UsEgfv3) | Claude Pro Michel | MD-LIB | 05/12/2026 | Inconnu |
+| Pilotage | [PILOTAGE](https://claude.ai/code/session_01Sptc2dsoR8qj8iJsS9XqbG) | Claude Pro Michel | MD-LIB, PILOTAGE-PORTFOLIO, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 28/11/2026 21:20 | Inconnu (archivée) |
+| Pilotage | [Interface UI redesign proposals](https://claude.ai/code/session_01Sptc2gYUuaFw1DkfTdtjJp) | Claude Pro Michel | MD-LIB, PILOTAGE-PORTFOLIO | 26/11/2026 16:39 | Inconnu (archivée) |
+| SMS-mail | [SMS MULTI](https://claude.ai/code/session_01Sptc2fMttRAK9wjeH2gAAs) | Claude Pro Michel | sms-mail-multi, MD-LIB | 27/11/2026 23:23 | Inconnu (archivée) |
+| SMS-mail | [SMS MULTI](https://claude.ai/code/session_01Sptc2edZByhPYnPrVkdghP) | Claude Pro Michel | MD-LIB, sms-mail-multi | 27/11/2026 16:02 | Terminé (validé, archivée) |
+| SMS-mail | [SMS MULTI](https://claude.ai/code/session_01Sptc2czVjCYbk9ZPJpoB3E) | Claude Pro Michel | MD-LIB, sms-mail-multi | 16/11/2026 19:48 | Inconnu (archivée) |
+| SMS-mail | [Pull](https://claude.ai/code/session_01Sptc2ep4DmPZkVDJpAPLmH) | Claude Pro Michel | sms-mail-multi | 30/10/2026 21:54 | Inconnu (archivée) |
+| SMS-mail | [SMS SOLO/MULTI OPUS](https://claude.ai/code/session_01Dtnmsd6jKYBuQ6XhyNjJ9C) | Claude Pro Michel | MD-LIB, sms-mail-multi, une sauvegarde privée | 29/10/2026 10:41 | Terminé (validé, archivée) |
+| SMS-mail | [SMS SOLO/MULTI OPUS](https://claude.ai/code/session_01TUCCiXqhGdk9eYB7uk9uXY) | Claude Pro Michel | sms-mail-multi, SMS-mail, MD-LIB, deux sauvegardes privées | 23/10/2026 07:56 | Inconnu (archivée) |
+| SMS-mail, AGORA | [AGORA.md AG-001 session B](https://claude.ai/code/session_01GGMGQspvYeFcdZCgPp6R4m) | Claude Pro Michel | sms-mail-multi, SMS-mail, MD-LIB, deux sauvegardes privées | 27/09/2026 10:02 | Inconnu (archivée) |
+| Ateliers | [ATELIERS ALWAYSDATA](https://claude.ai/code/session_01Sptc2ez1GSQmw7SJAQ5Tah) | Claude Pro Michel | ateliers-cd47_NextStep, ATELIERS_NEWGEN, MD-LIB, ateliers-backups | 25/11/2026 09:58 | Inconnu (archivée) |
+| Ateliers | [ATELIERS ALWAYSDATA](https://claude.ai/code/session_01Sptc2g8F8eZthzmX7sBFNP) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, sms-mail-multi, PAPPERBOARD, FICHES_MEMO_ACTION_KOLB, PPTX-CREATOR | 04/11/2026 22:07 | Inconnu (passation faite, archivée) |
+| Ateliers | [ALWAYSDATA ATELIERS](https://claude.ai/code/session_01Sptc2cBykmfijwHPT5fJHv) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, sms-mail-multi, PAPPERBOARD, FICHES_MEMO_ACTION_KOLB, PPTX-CREATOR | 04/11/2026 06:47 | Inconnu (archivée) |
+| Ateliers | [ALWAYSDATA ATELIERS](https://claude.ai/code/session_01Sptc2dN2HBUfd3nMUDbDVL) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups | 29/10/2026 09:13 | Inconnu (archivée) |
+| Ateliers | [ALWAYSDATA ATELIERS](https://claude.ai/code/session_01UzvQDuAHryZcg95r5bmRoM) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, sms-mail-multi, PAPPERBOARD, FICHES_MEMO_ACTION_KOLB, PPTX-CREATOR | 28/10/2026 07:24 | Inconnu (archivée) |
+| Ateliers | [ALWAYSDATA ATELIERS](https://claude.ai/code/session_01RFTEby5PGuwTBCMS9gdY2Y) | Claude Pro Michel | ATELIERS_NEWGEN, ateliers-cd47_NextStep, MD-LIB, ateliers-backups, GDINV2, PAPPERBOARD | 26/10/2026 21:56 | Inconnu (archivée) |
+| Ateliers | [Mail reçu](https://claude.ai/code/session_01DWd1dKdFoNZ74zrx4F2JMD) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, ateliers-backups | 22/10/2026 09:45 | Inconnu (archivée) |
+| Ateliers | [Pull request](https://claude.ai/code/session_01XXhG4iVYBjunN4PTrvbQ3L) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 21/10/2026 20:55 | Inconnu (archivée) |
+| Ateliers | [ALWAYSDATA ATELIERS](https://claude.ai/code/session_01D5EBoouFKZpU68JVDyTaY5) | Claude Pro Michel | MD-LIB, ateliers-cd47_NextStep, ATELIERS_NEWGEN, GDINV2, SMS-mail, sms-mail-multi, ateliers-backups | 02/10/2026 07:27 | Inconnu (archivée) |
+| Ateliers | [NEXSTSTEP/NEWGEN V2 OPUS](https://claude.ai/code/session_01Dq1xi3cByqsXe3bCHdZU8S) | Claude Pro Michel | ateliers-cd47_NextStep, ATELIERS_NEWGEN, MD-LIB | 23/09/2026 22:36 | Inconnu (archivée) |
+| Ateliers, AGORA | [Session B AGORA](https://claude.ai/code/session_01UcGCFjgkhJPdeTB5wWVVpr) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN | 23/09/2026 23:20 | Inconnu (archivée) |
+| Ateliers, AGORA | [AGORA.md ATELIERS_NEWGEN session B](https://claude.ai/code/session_011QtWNNrZWE4diyQoD9qSuT) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 22/09/2026 22:53 | Inconnu (archivée) |
+| Ateliers, AGORA | [Réponse AG-006 session B](https://claude.ai/code/session_013TGjk2AiLarT9qMPtwCxna) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 22/09/2026 22:53 | Inconnu (archivée) |
+| Ateliers, AGORA | [AGORA.md ATELIERS_NEWGEN AG-006](https://claude.ai/code/session_0137TZRUSL4istqyFjBErmoK) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 22/09/2026 22:52 | Inconnu (archivée) |
+| Ateliers, AGORA | [Synthèse AGORA.md session B](https://claude.ai/code/session_01JEYQdVYqmPkkuRZ3GgXV6R) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 22/09/2026 20:51 | Inconnu (archivée) |
+| Ateliers, AGORA | [AGORA.md ATELIERS_NEWGEN session B](https://claude.ai/code/session_01HtHCRwsfooFexv8ztoyAPc) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep | 22/09/2026 19:32 | Inconnu (archivée) |
+| Ateliers, AGORA | [TEST AGORA](https://claude.ai/code/session_017sTFyshyajWbHiqkqXPB3V) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN | 21/09/2026 21:57 | Inconnu (archivée) |
+| Reporting | [MENTI ANALYSER](https://claude.ai/code/session_01Sptc2coSTSQGdy6tzdM7yt) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, MentiAnalyser | 25/11/2026 14:40 | Inconnu |
+| Reporting | [CR CONUM](https://claude.ai/code/session_01Sptc2fr9kkSWwvnRLKCJb4) | Claude Pro Michel | MD-LIB, CRConum-V10 | 13/11/2026 20:49 | Inconnu (archivée) |
+| Reporting, AGORA | [MentiAnalyser AG-001 vérification](https://claude.ai/code/session_01Sptc2fq3Y9ymiV7dsU17o6) | Claude Pro Michel | MentiAnalyser | 02/11/2026 17:42 | Inconnu (archivée) |
+| GDINV2 | [GDINV2](https://claude.ai/code/session_01Sptc2eft6c8tQCs42NaKc1) | Claude Pro Michel | ATELIERS_NEWGEN, ateliers-cd47_NextStep, MD-LIB, ateliers-backups, GDINV2, une sauvegarde privée | 29/10/2026 12:51 | Inconnu (archivée) |
+| GDINV2 | [Fichier XLSX test](https://claude.ai/code/session_01GYCxWLTm2nRAhZ3NU3Dib5) | Claude Pro Michel | MD-LIB, GDINV2, ATELIERS_NEWGEN, PAPPERBOARD, ateliers-cd47_NextStep | 20/10/2026 09:08 | Inconnu (archivée) |
+| GDINV2, AGORA | [GDIN V2 AGORA](https://claude.ai/code/session_01HxARQWPSvQE1NekZc3GZaG) | Claude Pro Michel | GDINV2 | 21/09/2026 23:52 | Inconnu (archivée) |
+| WoocLight | [WOOCLIGHT](https://claude.ai/code/session_01RfXXkkyNMUNYJPEDf7dRPD) | Claude Pro Michel | PAPPERBOARD, MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, SMS-mail, sms-mail-multi, FICHES_MEMO_ACTION_KOLB | 18/10/2026 19:20 | Inconnu (archivée) |
+| WoocLight, AGORA | [AGORA.md AG-003 session B](https://claude.ai/code/session_01W55sYzuqjcdp4pCjVm9J7X) | Claude Pro Michel | MD-LIB, PAPPERBOARD | 17/10/2026 22:54 | Inconnu (archivée) |
+| WoocLight, AGORA | [Session B AGORA](https://claude.ai/code/session_01LC93pq16FAYTb2z6Rb5ZWk) | Claude Pro Michel | PAPPERBOARD, MD-LIB | 17/10/2026 20:58 | Inconnu (archivée) |
+| SpeedDial | [Je reprends](https://claude.ai/code/session_01Sptc2ftWPi3PshJA7r2yX7) | Claude Pro Michel | MD-LIB, SpeedDial | 24/11/2026 23:40 | Inconnu (archivée) |
+| SpeedDial | [SPEEDDIAL](https://claude.ai/code/session_01Sptc2dbiHeWC845JhQasdt) | Claude Pro Michel | MD-LIB, SpeedDial | 24/11/2026 23:36 | Inconnu (archivée) |
+| Fiches et supports | [FICHES_MEMO_ACTION_KOLB](https://claude.ai/code/session_01D7YKyEjAbxe8QemaLPWwZ1) | Claude Pro Michel | MD-LIB, FICHES_MEMO_ACTION_KOLB, FICHES-GENERATOR | 30/09/2026 16:17 | Inconnu (archivée) |
+| Fiches et supports | [FICHES_MEMO_ACTION_KOLB repository](https://claude.ai/code/session_0178iouRJcKnZ4tC2i1vYshe) | Claude Pro Michel | MD-LIB, FICHES_MEMO_ACTION_KOLB | 29/09/2026 20:19 | Inconnu (archivée) |
+| PPTX | [PPTX CREATOR OPUS](https://claude.ai/code/session_0112SXhdGNLZkoRoWwidkVFK) | Claude Pro Michel | MD-LIB, PPTX-CREATOR | 26/11/2026 18:08 | À reprendre : test navigateur à faire |
+| PPTX | [PPTX CREATOR](https://claude.ai/code/session_01HekS7bUThyx3N7ecAwj6Ld) | Claude Pro Michel | PPTX-CREATOR, MD-LIB | 28/09/2026 16:02 | Inconnu (archivée) |
+| Passations | [Bridge de passation V1](https://claude.ai/code/session_01Sptc2cuJBTHsjFWvFmoGFG) | Claude Pro Michel | MD-LIB | 23/11/2026 20:53 | Inconnu (archivée) |
+| MD-LIB, AGORA | [AGORA](https://claude.ai/code/session_01Sptc2eRhosGhRkWepRJ74i) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, ateliers-cd47_NextStep, GDINV2, sms-mail-multi, PAPPERBOARD, SpeedDial, MentiAnalyser | 29/11/2026 18:49 | Inconnu |
+| MD-LIB, AGORA | [AGORA GENESIS](https://claude.ai/code/session_0168bGSAq4fPuD3aGV4YZbEy) | Claude Pro Michel | MD-LIB, ATELIERS_NEWGEN, GDINV2, ateliers-cd47_NextStep, SMS-mail, sms-mail-multi, PAPPERBOARD, FICHES_MEMO_ACTION_KOLB, PPTX-CREATOR | 29/11/2026 18:06 | Inconnu |
+| MD-LIB, AGORA | [AGORA.md et AG-002](https://claude.ai/code/session_01WW5rwEgJfb2E4owzNRGpNN) | Claude Pro Michel | MD-LIB | 17/10/2026 21:40 | Inconnu (archivée) |
+| MD-LIB, AGORA | [Améliorations Agora](https://claude.ai/code/session_01MiuuJcuCyWqdBWFVag5Ccu) | Claude Pro Michel | MD-LIB | 22/09/2026 07:17 | Inconnu (archivée) |
+| MD-LIB, AGORA | [AGORA.md et AG-001](https://claude.ai/code/session_01MdbZ8KeGKcw2NPQcVnx89b) | Claude Pro Michel | MD-LIB | 22/09/2026 07:05 | Inconnu (archivée) |
+| MD-LIB | [Règle 62 de collaboration.md](https://claude.ai/code/session_01Sptc2gGGqXCuCEsvwzVn1b) | Claude Pro Michel | MD-LIB | 04/11/2026 06:39 | Inconnu (archivée) |
+| MD-LIB | [Hook verification](https://claude.ai/code/session_01Sptc2cKnZRp7HzwV7ey8a7) | Claude Pro Michel | MD-LIB | 30/10/2026 21:56 | Inconnu (archivée) |
 | Pilotage | PILOTAGE | Claude Pro Aldayaa | PILOTAGE-PORTFOLIO | 25/11/2026 16:15 | Inconnu |
 | Pilotage | PILOTAGE | Claude Pro Aldayaa | PILOTAGE-PORTFOLIO | 25/11/2026 15:43 | Inconnu (archivée) |
 | SMS-mail | SMS MULTI | Claude Pro Aldayaa | MD-LIB, sms-mail-multi | 10/12/2026 09:26 | Inconnu |
