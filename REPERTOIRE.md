@@ -152,7 +152,7 @@ Dépôt public : ni donnée d'usager, ni secret, ni nouveau nom de dépôt priv�
 | Ateliers | [ATELIERS ALWAYSDATA](https://chatgpt.com/c/6b0163e3-6658-83ed-ad3d-10e22c95a04a) | Codex Plus Michel | ATELIERS_NEWGEN | 20/12/2026 09:07 | Inconnu |
 | Reporting | [REPORTING ATTEE](https://chatgpt.com/c/6b1083d7-0eac-83eb-aa1b-158464ab5049) | Codex Plus Michel | suivi-accompagnements | 18/12/2026 09:12 | Inconnu |
 | Reporting | [MENTI ANALYZER](https://chatgpt.com/c/6b044f63-e3ec-83eb-a9ef-205f824d807d) | Codex Plus Michel | MentiAnalyser | Inconnue | Inconnu |
-| GDINV2 | [GDINV2](codex://threads/01a18e66-cfd5-77d8-a8f3-bd7749f5806e) | Codex Plus Michel | GDINV2 | 25/12/2026 23:57 | Inconnu |
+| GDINV2 | GDINV2 | Codex Plus Michel | GDINV2 | 25/12/2026 23:57 | Inconnu |
 | WoocLight | [WOOCLIGHT NVLLE CHARTE](https://chatgpt.com/c/6afb63a0-69bc-8191-83f0-0c1f311ef04c) | Codex Plus Michel | PAPPERBOARD | 20/12/2026 20:32 | Inconnu |
 | Brainstorming, AGORA | [Choisir entre brainstorming et Agora](https://chatgpt.com/c/6b13cd78-4794-83eb-9d9f-1b0f91127056) | Codex Plus Michel | MD-LIB | 05/12/2026 19:26 | Inconnu |
 | Répertoire des sessions | [Ajout sessions au répertoire](https://chatgpt.com/g/g-p-6b3234ab699c819198c3ca9c43b704c1/c/6b3234b2-94a8-83eb-ad04-ab803881280b) | Codex Plus Aldayaa | MD-LIB | 28/12/2026 | Ouvert |
