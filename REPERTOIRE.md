@@ -155,18 +155,18 @@ Dépôt public : ni donnée d'usager, ni secret, ni nouveau nom de dépôt priv�
 | GDINV2 | GDINV2 | Codex Plus Michel | GDINV2 | 25/12/2026 23:57 | Inconnu |
 | WoocLight | WOOCLIGHT NVLLE CHARTE | Codex Plus Michel | PAPPERBOARD | 20/12/2026 20:32 | Inconnu |
 | Brainstorming, AGORA | Choisir entre brainstorming et Agora | Codex Plus Michel | MD-LIB | 05/12/2026 19:26 | Inconnu |
-| Répertoire des sessions | Ajout sessions au répertoire | Codex Plus Aldayaa | MD-LIB | 28/12/2026 | Ouvert |
-| Concertation Cap 47 | Prise de connaissance du document | Codex Plus Aldayaa | MD-LIB | 11/12/2026 | Inconnu |
-| Passations / paramètres | Accéder aux instructions personnalisées | Codex Plus Aldayaa | MD-LIB, un dépôt privé | 23/11/2026 | Inconnu |
-| Passations | Reprise du projet (nom du dépôt privé masqué) | Codex Plus Aldayaa | Un dépôt privé | 23/11/2026 | Inconnu |
-| Passations | Test reprise intercomptes | Codex Plus Aldayaa | Un dépôt privé | Inconnue | Inconnu |
-| Reporting | Adapter le prompt au dépôt | Codex Plus Aldayaa | Un dépôt privé, PILOTAGE-PORTFOLIO | Inconnue | Inconnu |
-| Pilotage | Application R13 systématique | Codex Plus Aldayaa | PILOTAGE-PORTFOLIO | 23/11/2026 | Inconnu |
-| Reporting | Contrôle reprise projet | Codex Plus Aldayaa | Un dépôt privé | 23/11/2026 | Inconnu |
-| Pilotage | Reprise du portefeuille GitHub | Codex Plus Aldayaa | PILOTAGE-PORTFOLIO | 23/11/2026 | Inconnu |
+| Répertoire des sessions | [Ajout sessions au répertoire](https://chatgpt.com/g/g-p-6b3234ab699c819198c3ca9c43b704c1/c/6b3234b2-94a8-83eb-ad04-ab803881280b) | Codex Plus Aldayaa | MD-LIB | 28/12/2026 | Ouvert |
+| Concertation Cap 47 | [Prise de connaissance du document](https://chatgpt.com/c/6b1c29e4-7078-83eb-b4d3-9086c7a83867) | Codex Plus Aldayaa | MD-LIB | 11/12/2026 | Inconnu |
+| Passations / paramètres | [Accéder aux instructions personnalisées](https://chatgpt.com/c/6b04a937-bdcc-83ed-a42b-846131cbbef5) | Codex Plus Aldayaa | MD-LIB, un dépôt privé | 23/11/2026 | Inconnu |
+| Passations | [Reprise du projet (nom du dépôt privé masqué)](https://chatgpt.com/c/6b04a6f3-8140-83ed-bd20-0f98a8f2df0f) | Codex Plus Aldayaa | Un dépôt privé | 23/11/2026 | Inconnu |
+| Passations | [Test reprise intercomptes](https://chatgpt.com/c/6b049c20-2604-83ed-beef-e9fd51fb8b8c) | Codex Plus Aldayaa | Un dépôt privé | Inconnue | Inconnu |
+| Reporting | [Adapter le prompt au dépôt](https://chatgpt.com/g/g-p-6b0477cc9edc8191b4c84c40fd5ce40e/c/6b047b6a-230c-83ed-afac-b2b8bf641540) | Codex Plus Aldayaa | Un dépôt privé, PILOTAGE-PORTFOLIO | Inconnue | Inconnu |
+| Pilotage | [Application R13 systématique](https://chatgpt.com/g/g-p-6b04785de970819189a2bed82636dbc4/c/6b047b24-1144-83ed-bd6d-176bb69c8ec1) | Codex Plus Aldayaa | PILOTAGE-PORTFOLIO | 23/11/2026 | Inconnu |
+| Reporting | [Contrôle reprise projet](https://chatgpt.com/g/g-p-6b0477cc9edc8191b4c84c40fd5ce40e/c/6b0477ce-5124-83eb-97fb-4955e2c2c54d) | Codex Plus Aldayaa | Un dépôt privé | 23/11/2026 | Inconnu |
+| Pilotage | [Reprise du portefeuille GitHub](https://chatgpt.com/g/g-p-6b04785de970819189a2bed82636dbc4/c/6b047861-73c0-83eb-bb10-c167c5c4837a) | Codex Plus Aldayaa | PILOTAGE-PORTFOLIO | 23/11/2026 | Inconnu |
 | Rédaction de mail | réécrit moi ce mail (titre abrégé et neutralisé) | Codex Plus Aldayaa | Aucun dépôt identifié | 16/12/2026 | Inconnu (archivée) |
-| SMS-mail | SMS MULTI | Codex Plus Aldayaa | Non vérifié | 11/12/2026 | Inconnu (archivée) |
-| Ateliers | ALWAYSDATA ATELIERS | Codex Plus Aldayaa | Non vérifié | 29/11/2026 | Inconnu (archivée) |
-| Passations | Reprise du projet | Codex Plus Aldayaa | MD-LIB, un dépôt privé | 23/11/2026 | Inconnu (archivée) |
+| SMS-mail | [SMS MULTI](codex://threads/6b1c0d78-61b0-83ed-9654-d9443bdbe077) | Codex Plus Aldayaa | Non vérifié | 11/12/2026 | Inconnu (archivée) |
+| Ateliers | [ALWAYSDATA ATELIERS](codex://threads/6b0c59cf-ec08-83ed-95b2-96e63b5f404a) | Codex Plus Aldayaa | Non vérifié | 29/11/2026 | Inconnu (archivée) |
+| Passations | [Reprise du projet](https://chatgpt.com/c/6b04a565-ce6c-83ed-9eca-2e7acf025a48) | Codex Plus Aldayaa | MD-LIB, un dépôt privé | 23/11/2026 | Inconnu (archivée) |
 
 **Complément du 28/12/2026 — Codex Plus Aldayaa :** sessions du compte visibles dans les récents, les projets et les archives de l'interface en mode Codex ; la recherche étiquette des échanges antérieurs « ChatGPT », sans preuve de leur mode de création Codex. L'inventaire couvre les sessions avec contenu retrouvées, dont quatre archivées ; une conversation vide « New chat » est exclue. Les dates correspondent aux derniers échanges connus ou à la date de mise à jour affichée des archives ; données manquantes indiquées comme inconnues ou non vérifiées. Deux titres ont été neutralisés pour préserver la confidentialité.
