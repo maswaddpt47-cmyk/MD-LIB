@@ -1,7 +1,7 @@
 # Répertoire des sessions
 
 Mis à jour le 30/12/2026. Comptes listés : Claude Pro Michel,
-Claude Pro Aldayaa, Codex Plus Michel et Codex Plus Aldayaa.
+Claude Pro Aldayaa, Codex Plus Michel, Codex Plus Aldayaa et Michel Plus.
 
 Pour retrouver une session : chercher le sujet, puis le titre et la date dans
 Claude Code ou Codex. Un titre en lien ouvre la session, si l'on est connecté au
@@ -170,5 +170,6 @@ Dépôt public : ni donnée d'usager, ni secret, ni nouveau nom de dépôt priv�
 | SMS-mail | SMS MULTI | Codex Plus Aldayaa | Non vérifié | 11/12/2026 | Inconnu (archivée) |
 | Ateliers | ALWAYSDATA ATELIERS | Codex Plus Aldayaa | Non vérifié | 29/11/2026 | Inconnu (archivée) |
 | Passations | [Reprise du projet](https://chatgpt.com/c/6b04a565-ce6c-83ed-9eca-2e7acf025a48) | Codex Plus Aldayaa | MD-LIB, un dépôt privé | 23/11/2026 | Inconnu (archivée) |
+| Passations | Passation de projet (titre neutralisé) | Michel Plus | Un dépôt privé | 30/12/2026 | Passation publiée, accès autre compte à vérifier |
 
 **Complément du 28/12/2026 — Codex Plus Aldayaa :** sessions du compte visibles dans les récents, les projets et les archives de l'interface en mode Codex ; la recherche étiquette des échanges antérieurs « ChatGPT », sans preuve de leur mode de création Codex. L'inventaire couvre les sessions avec contenu retrouvées, dont quatre archivées ; une conversation vide « New chat » est exclue. Les dates correspondent aux derniers échanges connus ou à la date de mise à jour affichée des archives ; données manquantes indiquées comme inconnues ou non vérifiées. Deux titres ont été neutralisés pour préserver la confidentialité.
