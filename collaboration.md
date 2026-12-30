@@ -161,6 +161,28 @@ autres lignes ; compte inconnu : le demander (décision du 28/12/2026). Session
 Claude : écrire le titre `[Titre](https://claude.ai/code/session_…)` ; adresse
 inconnue : titre seul, sans l'inventer (décision du 29/12/2026).
 
+**Passation opérationnelle (30/12/2026).** Actualiser progressivement la
+passation du projet (règle 8ter), dans son dépôt ou son espace autorisé,
+jamais dans CHANTIERS.md de MD-LIB pour un autre projet. Avant clôture,
+comparer la passation à la conversation source, aux décisions et aux
+livrables réels. Vérifier les huit rubriques suivantes, sans dupliquer
+les documents existants : contexte et objectifs ; méthode et ordre des
+étapes ; documents reçus, analysés et manquants ; acquis, conclusions et
+sources ; décisions et contraintes ; livrables attendus (format, contenu,
+critères de validation), réalisés (état, version, emplacement et accès
+vérifiés) et restant à produire ; tâches ouvertes et première action ;
+contrôle de reprise autonome. Signaler explicitement les rubriques sans
+objet, les informations non retrouvées et les accès manquants.
+Respecter la confidentialité : référencer les pièces sensibles dans leur
+espace autorisé, sans les publier dans Git. Ne pas supposer que l'autre
+compte y a accès. Publier selon les protections du projet, relire les
+fichiers distants et fournir un seul prompt de reprise avec dépôt, branche,
+commit, liens et première action. Ne confirmer l'archivage qu'après ce
+contrôle ; si une source ou un accès essentiel manque, annoncer une
+passation partielle et le moyen de la compléter. Ne pas refaire les tâches
+déjà validées sans motif. À la reprise, vérifier l'état réel et les accès
+avant de poursuivre, sans demander à l'utilisateur de réexpliquer le projet.
+
 **33.** Avant diffusion de chiffres à d'autres personnes que l'utilisateur,
 notamment aux élus ou à la hiérarchie, faire auditer les indicateurs par une
 IA d'un autre éditeur qui n'a pas écrit le changement
