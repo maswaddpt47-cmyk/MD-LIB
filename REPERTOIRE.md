@@ -1,6 +1,6 @@
 # Répertoire des sessions
 
-Mis à jour le 29/12/2026. Comptes listés : Claude Pro Michel,
+Mis à jour le 30/12/2026. Comptes listés : Claude Pro Michel,
 Claude Pro Aldayaa, Codex Plus Michel et Codex Plus Aldayaa.
 
 Pour retrouver une session : chercher le sujet, puis le titre et la date dans
@@ -155,6 +155,7 @@ Dépôt public : ni donnée d'usager, ni secret, ni nouveau nom de dépôt priv�
 | GDINV2 | GDINV2 | Codex Plus Michel | GDINV2 | 25/12/2026 23:57 | Inconnu |
 | WoocLight | WOOCLIGHT NVLLE CHARTE | Codex Plus Michel | PAPPERBOARD | 20/12/2026 20:32 | Inconnu |
 | Brainstorming, AGORA | Choisir entre brainstorming et Agora | Codex Plus Michel | MD-LIB | 05/12/2026 19:26 | Inconnu |
+| Reporting | [Bilans d’ateliers (titre abrégé)](https://chatgpt.com/g/g-p-6b045a21cf94819195a6de19b5ecc106-redaction-rapports-quizz/c/6b045a2a-1d2c-83eb-a9c9-72200a1c224d) | Codex Plus Michel | Un dépôt privé | 30/12/2026 | Passation préparée, reprise à vérifier |
 | Répertoire des sessions | [Ajout sessions au répertoire](https://chatgpt.com/g/g-p-6b3234ab699c819198c3ca9c43b704c1/c/6b3234b2-94a8-83eb-ad04-ab803881280b) | Codex Plus Aldayaa | MD-LIB | 28/12/2026 | Ouvert |
 | Concertation Cap 47 | [Prise de connaissance du document](https://chatgpt.com/c/6b1c29e4-7078-83eb-b4d3-9086c7a83867) | Codex Plus Aldayaa | MD-LIB | 11/12/2026 | Inconnu |
 | Passations / paramètres | [Accéder aux instructions personnalisées](https://chatgpt.com/c/6b04a937-bdcc-83ed-a42b-846131cbbef5) | Codex Plus Aldayaa | MD-LIB, un dépôt privé | 23/11/2026 | Inconnu |
