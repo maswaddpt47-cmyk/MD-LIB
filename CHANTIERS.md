@@ -4,7 +4,7 @@
 
 ## Contrôles et reprise
 
-- 30/12/2026 : règle 32 renforcée avec accord utilisateur : passation opérationnelle, inventaire des livrables et contrôle d'autonomie avant archivage. Source commune `collaboration.md`, commit `8ef39a3`. Pas de nouveau fichier ni propagation groupée ; vérifier les adaptations locales au prochain passage. Essai réel de reprise indépendante restant à effectuer.
+- 30/12/2026 : règle 32 renforcée avec accord utilisateur : passation opérationnelle, inventaire des livrables et contrôle d'autonomie avant archivage. Source commune `collaboration.md`, commit `8ef39a3`. Pas de nouveau fichier ni propagation groupée ; vérifier les adaptations locales au prochain passage. Premier essai réel de reprise indépendante : **partiel** (sources et livrables insuffisamment référencés, accès du compte cible non vérifiés, ordre divergent). Correction de la procédure : règle 32 en trois étapes, émetteur → test destinataire → correction/retest et validation avant archivage (`87d9a71`). Le succès du retest reste à établir dans le projet concerné.
 
 - `outils/attendre-deploiement.sh` vérifie la dernière tentative du workflow,
   la tâche et l'étape de publication attendus pour le SHA. GitHub Pages
