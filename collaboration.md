@@ -177,11 +177,27 @@ Respecter la confidentialité : référencer les pièces sensibles dans leur
 espace autorisé, sans les publier dans Git. Ne pas supposer que l'autre
 compte y a accès. Publier selon les protections du projet, relire les
 fichiers distants et fournir un seul prompt de reprise avec dépôt, branche,
-commit, liens et première action. Ne confirmer l'archivage qu'après ce
-contrôle ; si une source ou un accès essentiel manque, annoncer une
-passation partielle et le moyen de la compléter. Ne pas refaire les tâches
-déjà validées sans motif. À la reprise, vérifier l'état réel et les accès
-avant de poursuivre, sans demander à l'utilisateur de réexpliquer le projet.
+commit, liens et première action. Distinguer trois étapes :
+1. **Émetteur — préparation et publication** : effectuer les contrôles ci-dessus
+   et annoncer « publiée — validation destinataire en attente » avec le commit.
+2. **Destinataire — test de reprise indépendant** : depuis une session sans
+   historique dans le compte cible, lire les sources au commit annoncé, vérifier
+   réellement les accès essentiels (en lecture seule), restituer l'objectif,
+   les acquis, la première action unique et les livrables sans réexplication.
+   Répondre brièvement : verdict (complète / partielle / bloquée), écarts,
+   accès impossibles, corrections nécessaires. Ne pas confondre un lien ou
+   un accès de l'émetteur avec un accès vérifié du destinataire.
+3. **Correction et validation** : l'émetteur corrige les écarts dans les
+   fichiers existants, publie et vérifie, puis le destinataire reteste les
+   points corrigés. Consigner le verdict et le commit testé dans la passation
+   du projet. Seul un test concluant autorise l'annonce « passation validée »
+   et l'archivage de la session source ; sinon signaler la passation partielle
+   ou bloquée, les limites et le moyen de les lever. Une reprise partielle
+   peut avancer sur les tâches non bloquées, sans perdre les références.
+
+Actualiser les acquis et livrables au fil du travail, pas seulement lorsque
+le quota expire. Ne pas refaire les tâches déjà validées sans motif, ni
+imposer un nouveau test intégral après une simple correction ciblée.
 
 **33.** Avant diffusion de chiffres à d'autres personnes que l'utilisateur,
 notamment aux élus ou à la hiérarchie, faire auditer les indicateurs par une
