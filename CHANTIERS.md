@@ -4,6 +4,8 @@
 
 ## Contrôles et reprise
 
+- 30/12/2026 : règle 32 renforcée avec accord utilisateur : passation opérationnelle, inventaire des livrables et contrôle d'autonomie avant archivage. Source commune `collaboration.md`, commit `8ef39a3`. Pas de nouveau fichier ni propagation groupée ; vérifier les adaptations locales au prochain passage. Essai réel de reprise indépendante restant à effectuer.
+
 - `outils/attendre-deploiement.sh` vérifie la dernière tentative du workflow,
   la tâche et l'étape de publication attendus pour le SHA. GitHub Pages
   automatique est le cas par défaut. Pour les autres workflows, utiliser les
